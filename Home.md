@@ -1,1 +1,1 @@
-* [**Manual How To Use JWT**](./Manual-How-To-Use-JWT) วิธีการใช้งาน JWT
+* [**How To Use JWT**](./How-To-Use-JWT) วิธีการใช้งาน JWT
