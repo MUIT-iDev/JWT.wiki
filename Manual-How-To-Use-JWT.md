@@ -1,13 +1,5 @@
 **Manual How To Use JWT**
 
-```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-```
-
 *   **Topics**
     *   Server REST Detail
     *   Over all REST Method detail
@@ -154,7 +146,7 @@ graph TD;
                 *   **server<span style="text-decoration:underline;">/v1/status?package=</span>**{**package**}
     *   **Flow Authen**
 
-
+![](https://drive.google.com/uc?export=view&id=1SGZODm_0lpVBFhYik73eQOAT-4fghGz_)
 
 ---
 
@@ -171,6 +163,9 @@ graph TD;
             *   Path
                 *   **server<span style="text-decoration:underline;">/v1/access/{APIKey}</span>**
     *   **Flow Authen**
+
+![](https://drive.google.com/uc?export=view&id=1UWfsWJXuswK-XIWL2AMyE1TkmXVaOdtI)
+
 ---
 
 
@@ -188,3 +183,5 @@ graph TD;
             *   Path
                 *   **server<span style="text-decoration:underline;">/v1/publickey?package=</span>**{**package**}
     *   **Flow Verify Signature**
+
+![](https://drive.google.com/uc?export=view&id=16PoSp0Xa0BB0Blk30iULH7DB3lpKpVC3)
