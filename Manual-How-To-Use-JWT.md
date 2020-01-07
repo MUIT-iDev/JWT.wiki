@@ -1,15 +1,5 @@
 **Manual How To Use JWT**
 
-```mermaid
-graph TD
-  A[Christmas] -->|Get money| B(Go shopping)
-  B --> C{Let me think}
-  C -->|One| D[Laptop]
-  C -->|Two| E[iPhone]
-  C -->|Three| F[fa:fa-car Car]
-		
-```
-
 *   **Topics**
     *   Server REST Detail
     *   Over all REST Method detail
@@ -155,6 +145,9 @@ graph TD
             *   Path
                 *   **server<span style="text-decoration:underline;">/v1/status?package=</span>**{**package**}
     *   **Flow Authen**
+
+
+
 ---
 
 
