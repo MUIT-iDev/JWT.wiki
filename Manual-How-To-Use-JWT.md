@@ -4,15 +4,15 @@
     *   [Server REST Detail](#server-rest-detail)
     *   [Over all REST Method detail](#over-all-rest-method-detail)
     *   [Category Client Authen](#category-client-authen)
-        *   Method /v1/authen/
-        *   Method /v1/access/
-        *   Method /v1/status/
-        *   Flow Authen
+        *   [Method /v1/authen/](#method-v1authen)
+        *   [Method /v1/access/](#method-v1access)
+        *   [Method /v1/status/](#method-v1status)
+        *   [Flow Authen](#flow-authen)
     *   [Category System Authen](#category-system-authen)
-        *   Flow Authen
+        *   [Flow Authen](#flow-authen-1)
     *   [Category API Verify Signature](#category-api-verify-signature)
-        *   Method /v1/publickey/
-        *   Flow Verify Signature
+        *   [Method /v1/publickey/](#method-v1publickey)
+        *   [Flow Verify Signature](#flow-verify-signature)
 ---
 
 *   ##### **Server REST Detail**
@@ -171,7 +171,7 @@
 
 *   ##### **Category API Verify Signature**
     *   API Service use for verify signature from token access.
-    *   **Method /v1/publickey/**
+    *   ##### **Method /v1/publickey/**
         *   Get public key for verify signature token access.
         *   **Package**
             *   Base64 all parameter, with “.” (dot).
