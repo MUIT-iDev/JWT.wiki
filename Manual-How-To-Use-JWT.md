@@ -24,7 +24,7 @@
         *   443
     *   Exp.
         *   https://{domain}/
-
+---
 
 *   ##### **Over all REST Method detail**
 
@@ -94,7 +94,10 @@
   </tr>
 </table>
 
-*   **Category Client Authen**
+---
+
+
+*   ##### **Category Client Authen**
     *   Client use for generate token key.
     *   **Method /v1/authen/**
         *   Authen and get token refresh.
@@ -142,12 +145,10 @@
             *   Path
                 *   **server<span style="text-decoration:underline;">/v1/status?package=</span>**{**package**}
     *   **Flow Authen**
+---
 
 
-
-
-
-*   **Category System Authen**
+*   ##### **Category System Authen**
     *   System use for generate token key.
     *   **Method /v1/access/**
         *   Get token access, with used API Key. And get token access for access API.
@@ -159,12 +160,10 @@
             *   Path
                 *   **server<span style="text-decoration:underline;">/v1/access/{APIKey}</span>**
     *   **Flow Authen**
+---
 
 
-
-
-
-*   **Category API Verify Signature**
+*   ##### **Category API Verify Signature**
     *   API Service use for verify signature from token access.
     *   **Method /v1/publickey/**
         *   Get public key for verify signature token access.
@@ -178,5 +177,3 @@
             *   Path
                 *   **server<span style="text-decoration:underline;">/v1/publickey?package=</span>**{**package**}
     *   **Flow Verify Signature**
-
-<!-- Docs to Markdown version 1.0β17 -->
