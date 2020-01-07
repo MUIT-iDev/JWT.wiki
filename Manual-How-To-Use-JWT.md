@@ -1,5 +1,13 @@
 **Manual How To Use JWT**
 
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
+
 *   **Topics**
     *   Server REST Detail
     *   Over all REST Method detail
