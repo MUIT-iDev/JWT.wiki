@@ -1,4 +1,4 @@
-**Manual How To Use JWT**
+**How To Use JWT**
 
 *   **Topics**
     *   [Server REST Detail](#server-rest-detail)
