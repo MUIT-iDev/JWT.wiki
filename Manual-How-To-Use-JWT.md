@@ -1,0 +1,182 @@
+**Manual How To Use JWT**
+
+*   **Topics**
+    *   Server REST Detail
+    *   Over all REST Method detail
+    *   Category Client Authen
+        *   Method /v1/authen/
+        *   Method /v1/access/
+        *   Method /v1/status/
+        *   Flow Authen
+    *   Category System Authen
+        *   Flow Authen
+    *   Category API Verify Signature
+        *   Method /v1/publickey/
+        *   Flow Verify Signature
+---
+
+*   ##### **Server REST Detail**
+    *   Domain
+        *   {domain}
+    *   Protocol
+        *   https
+    *   Port
+        *   443
+    *   Exp.
+        *   https://{domain}/
+
+
+*   ##### **Over all REST Method detail**
+
+<table>
+  <tr>
+   <td rowspan="2" >
+<strong>Category</strong>
+   </td>
+   <td rowspan="2" ><strong>Method Get</strong>
+   </td>
+   <td colspan="2" ><strong>Parameter</strong>
+   </td>
+   <td rowspan="2" ><strong>Parameter Detail</strong>
+   </td>
+  </tr>
+  <tr>
+   <td><strong>Query</strong>
+   </td>
+   <td><strong>Header</strong>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="3" ><strong>Client Authen</strong>
+   </td>
+   <td>/v1/authen/
+   </td>
+   <td colspan="2" >package
+   </td>
+   <td>username<strong>.</strong>password<strong>.</strong>systemKey
+   </td>
+  </tr>
+  <tr>
+   <td>/v1/access/
+   </td>
+   <td colspan="2" >package
+   </td>
+   <td>tokenRefresh<strong>.</strong>systemKey
+   </td>
+  </tr>
+  <tr>
+   <td>/v1/status/
+   </td>
+   <td colspan="2" >package
+   </td>
+   <td>statusAuthen<strong>.</strong>systemKey
+   </td>
+  </tr>
+  <tr>
+   <td><strong>System Authen</strong>
+   </td>
+   <td>/v1/access/
+   </td>
+   <td colspan="2" >-
+   </td>
+   <td>APIKey
+   </td>
+  </tr>
+  <tr>
+   <td><strong>API Verify Signature</strong>
+   </td>
+   <td>/v1/publickey/
+   </td>
+   <td colspan="2" >package
+   </td>
+   <td>tokenAccess.systemKey
+   </td>
+  </tr>
+</table>
+
+*   **Category Client Authen**
+    *   Client use for generate token key.
+    *   **Method /v1/authen/**
+        *   Authen and get token refresh.
+            *   Token refresh has expired in 12 hour.
+            *   When fail 3 time in 10 minutes, system has lock your username 1 hour, and then automatic unlock for your username.
+        *   **Package**
+            *   Base64 all parameter, with “.” (dot).
+            *   **username **
+                *   reverse(base64(username)) same MU account.
+            *   **password**
+                *   reverse(base64(password)) same MU account.
+            *   **systemkey**
+                *   System Key.
+        *   **Example.**
+            *   Function generate package
+                *   **package** = base64({**username**}.{**password**}.{**systemkey**})
+            *   Path
+                *   **server<span style="text-decoration:underline;">/v1/authen?package=</span>**{**package**}
+    *   **Method /v1/access/**
+        *   Get token access, with used token refresh from authen. And get token access for access API.
+            *   Token access has expired in 3 minutes.
+            *   Recommend  to use token access for access API in 1 time, and request new token access for use API in next time.
+        *   **Package**
+            *   Base64 all parameter, with “.” (dot).
+            *   **tokenRefresh**
+                *   Used Data “tokenRefresh” from package **authen**
+            *   **systemkey**
+                *   System Key.
+        *   **Example**
+            *   Function generate package
+                *   **package** = base64({**tokenRefresh**}.{**systemkey**})
+            *   Path
+                *   **server<span style="text-decoration:underline;">/v1/access?package=</span>**{**package**}
+    *   **Method /v1/status/**
+        *   Get status detail from authen **package**(tokenRefresh).
+        *   **Package**
+            *   Base64 all parameter, with “.” (dot).
+            *   **statusAuthen**
+                *   Used Data “statusAuthen” from package **authen**
+            *   **systemkey**
+                *   System Key.
+        *   **Example.**
+            *   Function generate package
+                *   **package** = base64({**statusAuthen**}.{**systemkey**})
+            *   Path
+                *   **server<span style="text-decoration:underline;">/v1/status?package=</span>**{**package**}
+    *   **Flow Authen**
+
+
+
+
+
+*   **Category System Authen**
+    *   System use for generate token key.
+    *   **Method /v1/access/**
+        *   Get token access, with used API Key. And get token access for access API.
+            *   Token access has expired in 3 minutes.
+            *   Recommend  to use token access for access API in 1 time, and request new token access for use API in next time.
+        *   **Package**
+            *   No Package.
+        *   **Example**
+            *   Path
+                *   **server<span style="text-decoration:underline;">/v1/access/{APIKey}</span>**
+    *   **Flow Authen**
+
+
+
+
+
+*   **Category API Verify Signature**
+    *   API Service use for verify signature from token access.
+    *   **Method /v1/publickey/**
+        *   Get public key for verify signature token access.
+        *   **Package**
+            *   Base64 all parameter, with “.” (dot).
+            *   **systemKey**
+                *   System key
+            *   **tokenAccess**
+                *   Used Data “tokenAccess” from package request API Authorization.
+        *   **Example**
+            *   Path
+                *   **server<span style="text-decoration:underline;">/v1/publickey?package=</span>**{**package**}
+    *   **Flow Verify Signature**
+
+<!-- Docs to Markdown version 1.0β17 -->
