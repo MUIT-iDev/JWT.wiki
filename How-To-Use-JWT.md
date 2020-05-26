@@ -4,7 +4,9 @@
     *   [Server REST Detail](#server-rest-detail)
     *   [Over all REST Method detail](#over-all-rest-method-detail)
     *   [Category Client Authen](#category-client-authen)
-        *   [Method /v1/authen/](#method-v1authen)
+        *   [Method Authen](#method-authen)
+            *   [/v1/authen/](#method-v1authen)
+            *   [/adfs/v1/authen/](#)
         *   [Method /v1/access/](#method-v1access)
         *   [Method /v1/status/](#method-v1status)
         *   [Flow Authen](#flow-authen)
@@ -47,13 +49,21 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="3" ><strong>Client Authen</strong>
+   <td rowspan="4" ><strong>Client Authen</strong>
    </td>
    <td>/v1/authen/
    </td>
    <td colspan="2" >package
    </td>
    <td>username<strong>.</strong>password<strong>.</strong>systemKey
+   </td>
+  </tr>
+  <tr>
+   <td>/adfs/v1/authen/
+   </td>
+   <td colspan="2" >-
+   </td>
+   <td>systemKey
    </td>
   </tr>
   <tr>
@@ -99,23 +109,26 @@
 
 *   ##### **Category Client Authen**
     *   Client use for generate token key.
-    *   ##### **Method /v1/authen/**
-        *   Authen and get token refresh.
-            *   Token refresh has expired in 12 hour.
-            *   When fail 3 time in 10 minutes, system has lock your username 1 hour, and then automatic unlock for your username.
-        *   **Package**
-            *   Base64 all parameter, with “.” (dot).
-            *   **username **
-                *   reverse(base64(username)) same MU account.
-            *   **password**
-                *   reverse(base64(password)) same MU account.
-            *   **systemkey**
-                *   System Key.
-        *   **Example.**
-            *   Function generate package
-                *   **package** = base64({**username**}.{**password**}.{**systemkey**})
-            *   Path
-                *   **server<span style="text-decoration:underline;">/v1/authen?package=</span>**{**package**}
+
+    *   ##### **Method Authen**
+        *   ##### **/v1/authen/**
+            *   Authen and get token refresh.
+                *   Token refresh has expired in 12 hour.
+                *   When fail 3 time in 10 minutes, system has lock your username 1 hour, and then automatic unlock for your username.
+            *   **Package**
+                *   Base64 all parameter, with “.” (dot).
+                *   **username **
+                    *   reverse(base64(username)) same MU account.
+                *   **password**
+                    *   reverse(base64(password)) same MU account.
+                *   **systemkey**
+                    *   System Key.
+            *   **Example.**
+                *   Function generate package
+                    *   **package** = base64({**username**}.{**password**}.{**systemkey**})
+                *   Path
+                    *   **server<span style="text-decoration:underline;">/v1/authen?package=</span>**{**package**}
+
     *   ##### **Method /v1/access/**
         *   Get token access, with used token refresh from authen. And get token access for access API.
             *   Token access has expired in 3 minutes.
