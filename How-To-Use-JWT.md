@@ -143,6 +143,8 @@
                     *   you can custom path for receive token refresh.
                     *   {0} is Token refresh.
                     *   `http://localhost:8888/etc/#token={0}`
+                    *   `http://domain.exp/token/{0}`
+                    *   `http://your.domain/?token={0}`
 
     *   ##### **Method /v1/access/**
         *   Get token access, with used token refresh from authen. And get token access for access API.
