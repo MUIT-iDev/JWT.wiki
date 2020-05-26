@@ -5,8 +5,8 @@
     *   [Over all REST Method detail](#over-all-rest-method-detail)
     *   [Category Client Authen](#category-client-authen)
         *   [Method Authen](#method-authen)
-            *   [/v1/authen/](#method-v1authen)
-            *   [/adfs/v1/authen/](#)
+            *   [/v1/authen/](#v1authen)
+            *   [/adfs/v1/authen/](#adfsv1authen)
         *   [Method /v1/access/](#method-v1access)
         *   [Method /v1/status/](#method-v1status)
         *   [Flow Authen](#flow-authen)
@@ -128,6 +128,17 @@
                     *   **package** = base64({**username**}.{**password**}.{**systemkey**})
                 *   Path
                     *   **server<span style="text-decoration:underline;">/v1/authen?package=</span>**{**package**}
+
+        *   ##### **/adfs/v1/authen/**
+            *   Authen and get token refresh.
+                *   Token refresh has expired in 12 hour.
+                *   Token refresh send to you system, with redirect on method GET.
+            *   **Package**
+                *   **systemkey**
+                    *   System Key.
+            *   **Example.**
+                *   Path
+                    *   **server<span style="text-decoration:underline;">/adfs/v1/authen/{systemkey}</span>**
 
     *   ##### **Method /v1/access/**
         *   Get token access, with used token refresh from authen. And get token access for access API.
