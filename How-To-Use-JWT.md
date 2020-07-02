@@ -127,7 +127,7 @@
                 *   Function generate package
                     *   **package** = base64({**username**}.{**password**}.{**systemkey**})
                 *   Path
-                    *   **server<span style="text-decoration:underline;">/v1/authen?package=</span>**{**package**}
+                    *   **{server}<span style="text-decoration:underline;">/v1/authen?package=</span>**{**package**}
 
         *   ##### **/adfs/v1/authen/**
             *   Authen and get token refresh.
@@ -160,7 +160,7 @@
             *   Function generate package
                 *   **package** = base64({**tokenRefresh**}.{**systemkey**})
             *   Path
-                *   **server<span style="text-decoration:underline;">/v1/access?package=</span>**{**package**}
+                *   **{server}<span style="text-decoration:underline;">/v1/access?package=</span>**{**package**}
     *   ##### **Method /v1/status/**
         *   Get status detail from authen **package**(tokenRefresh).
         *   **Package**
@@ -173,7 +173,7 @@
             *   Function generate package
                 *   **package** = base64({**statusAuthen**}.{**systemkey**})
             *   Path
-                *   **server<span style="text-decoration:underline;">/v1/status?package=</span>**{**package**}
+                *   **{server}<span style="text-decoration:underline;">/v1/status?package=</span>**{**package**}
     *   ##### **Flow Authen**
 
 ![](https://drive.google.com/uc?export=view&id=1SGZODm_0lpVBFhYik73eQOAT-4fghGz_)
@@ -191,7 +191,7 @@
             *   No Package.
         *   **Example**
             *   Path
-                *   **server<span style="text-decoration:underline;">/v1/access/{APIKey}</span>**
+                *   **{server}<span style="text-decoration:underline;">/v1/access/{APIKey}</span>**
     *   ##### **Flow Authen**
 
 ![](https://drive.google.com/uc?export=view&id=1UWfsWJXuswK-XIWL2AMyE1TkmXVaOdtI)
@@ -211,7 +211,7 @@
                 *   Used Data “tokenAccess” from package request API Authorization.
         *   **Example**
             *   Path
-                *   **server<span style="text-decoration:underline;">/v1/publickey?package=</span>**{**package**}
+                *   **{server}<span style="text-decoration:underline;">/v1/publickey?package=</span>**{**package**}
     *   ##### **Flow Verify Signature**
 
 ![](https://drive.google.com/uc?export=view&id=16PoSp0Xa0BB0Blk30iULH7DB3lpKpVC3)
