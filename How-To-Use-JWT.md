@@ -214,10 +214,10 @@
         *   Get public key for verify signature token access.
         *   **Package**
             *   Base64 all parameter, with “.” (dot).
-            *   **systemKey**
-                *   System key
             *   **tokenAccess**
                 *   Used Data “tokenAccess” from package request API Authorization.
+            *   **systemKey**
+                *   System key
         *   **Example**
             *   Path
                 *   **{server}<span style="text-decoration:underline;">/v1/publickey?package=</span>**{**package**}
