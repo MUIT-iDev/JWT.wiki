@@ -211,6 +211,7 @@
 *   ##### **Category API Verify Signature**
     *   API Service use for verify signature from token access.
     *   ##### **Method /v1/publickey/**
+    *   ##### **Method /v1/publickeypem/**
         *   Get public key for verify signature token access.
         *   **Package**
             *   Base64 all parameter, with “.” (dot).
