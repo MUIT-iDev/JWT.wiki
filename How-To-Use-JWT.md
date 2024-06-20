@@ -132,7 +132,7 @@
                 *   **{server}<span style="text-decoration:underline;">/v1/access?package=</span>**{**package**}
     *   ##### **Flow Authen**
 
-![](https://drive.google.com/uc?export=view&id=1SGZODm_0lpVBFhYik73eQOAT-4fghGz_)
+![](https://drive.google.com/uc?id=1_QSXveJ--xsC9gC7H3srat7ByiFA3ysk)
 
 [(top)](#how-to-use-jwt)
 
@@ -152,7 +152,7 @@
                 *   **{server}<span style="text-decoration:underline;">/v1/access/{APIKey}</span>**
     *   ##### **Flow Authen**
 
-![](https://drive.google.com/uc?export=view&id=1UWfsWJXuswK-XIWL2AMyE1TkmXVaOdtI)
+![](https://drive.google.com/uc?id=1_Q3e4rkIZojYWO650RsuSg88IArobn83)
 
 [(top)](#how-to-use-jwt)
 
@@ -175,6 +175,6 @@
                 *   **{server}<span style="text-decoration:underline;">/v1/publickey?package=</span>**{**package**}
     *   ##### **Flow Verify Signature**
 
-![](https://drive.google.com/uc?export=view&id=16PoSp0Xa0BB0Blk30iULH7DB3lpKpVC3)
+![](https://drive.google.com/uc?id=1_Pwxwk23X6gRsBYhRthPHx5S52KfDvLU)
 
 [(top)](#how-to-use-jwt)
