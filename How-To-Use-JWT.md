@@ -52,16 +52,8 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="4" ><strong>Client Authen</strong>
+   <td rowspan="3" ><strong>Client Authen</strong>
    </td>
-   <td>/v1/authen/
-   </td>
-   <td colspan="2" >package
-   </td>
-   <td>username<strong>.</strong>password<strong>.</strong>systemKey
-   </td>
-  </tr>
-  <tr>
    <td>/adfs/v1/authen/
    </td>
    <td colspan="2" >-
@@ -116,24 +108,6 @@
     *   Client use for generate token key.
 
     *   ##### **Method Authen**
-        *   ##### **/v1/authen/**
-            *   Authen and get token refresh.
-                *   Token refresh has expired in 12 hour.
-                *   When fail 3 time in 10 minutes, system has lock your username 1 hour, and then automatic unlock for your username.
-            *   **Package**
-                *   Base64 all parameter, with “.” (dot).
-                *   **username **
-                    *   reverse(base64(username)) same MU account.
-                *   **password**
-                    *   reverse(base64(password)) same MU account.
-                *   **systemkey**
-                    *   System Key.
-            *   **Example.**
-                *   Function generate package
-                    *   **package** = base64({**username**}.{**password**}.{**systemkey**})
-                *   Path
-                    *   **{server}<span style="text-decoration:underline;">/v1/authen?package=</span>**{**package**}
-
         *   ##### **/adfs/v1/authen/**
             *   Authen and get token refresh.
                 *   Token refresh has expired in 12 hour.
