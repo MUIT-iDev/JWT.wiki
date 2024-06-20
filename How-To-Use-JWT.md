@@ -5,10 +5,8 @@
     *   [Over all REST Method detail](#over-all-rest-method-detail)
     *   [Category Client Authen](#category-client-authen)
         *   [Method Authen](#method-authen)
-            *   [/v1/authen/](#v1authen)
             *   [/adfs/v1/authen/](#adfsv1authen)
         *   [Method /v1/access/](#method-v1access)
-        *   [Method /v1/status/](#method-v1status)
         *   [Flow Authen](#flow-authen)
     *   [Category System Authen](#category-system-authen)
         *   [Flow Authen](#flow-authen-1)
@@ -52,7 +50,7 @@
    </td>
   </tr>
   <tr>
-   <td rowspan="3" ><strong>Client Authen</strong>
+   <td rowspan="2" ><strong>Client Authen</strong>
    </td>
    <td>/adfs/v1/authen/
    </td>
@@ -67,14 +65,6 @@
    <td colspan="2" >package
    </td>
    <td>tokenRefresh<strong>.</strong>systemKey
-   </td>
-  </tr>
-  <tr>
-   <td>/v1/status/
-   </td>
-   <td colspan="2" >package
-   </td>
-   <td>statusAuthen<strong>.</strong>systemKey
    </td>
   </tr>
   <tr>
@@ -140,19 +130,6 @@
                 *   **package** = base64({**tokenRefresh**}.{**systemkey**})
             *   Path
                 *   **{server}<span style="text-decoration:underline;">/v1/access?package=</span>**{**package**}
-    *   ##### **Method /v1/status/**
-        *   Get status detail from authen **package**(tokenRefresh).
-        *   **Package**
-            *   Base64 all parameter, with “.” (dot).
-            *   **statusAuthen**
-                *   Used Data “statusAuthen” from package **authen**
-            *   **systemkey**
-                *   System Key.
-        *   **Example.**
-            *   Function generate package
-                *   **package** = base64({**statusAuthen**}.{**systemkey**})
-            *   Path
-                *   **{server}<span style="text-decoration:underline;">/v1/status?package=</span>**{**package**}
     *   ##### **Flow Authen**
 
 ![](https://drive.google.com/uc?export=view&id=1SGZODm_0lpVBFhYik73eQOAT-4fghGz_)
