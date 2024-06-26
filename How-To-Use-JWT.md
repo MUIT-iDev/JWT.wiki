@@ -124,6 +124,7 @@
                     *   **data**
                         * Full data package
                         * Min data package (***required)
+                        * [View data package](https://docs.google.com/document/d/1rlUoUKZQekDwcCGzYeva0WnQp4QV3b_BMCjn1vbBh-4/edit?usp=sharing)
             *   **Example.**
                 *   Path
                     *   **{server}/v1/regisToken/{apiKey}?token={package}**
