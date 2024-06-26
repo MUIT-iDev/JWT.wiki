@@ -115,6 +115,19 @@
                     *   `http://domain.exp/token/{0}`
                     *   `http://your.domain/?token={0}`
 
+        *   ##### **/v1/regisToken/{apiKey}**
+            *   Get token refresh.
+                *   Generate token refresh, with custom data.
+                *   Token refresh has expired in 12 hour.
+            *   **Package**
+                *   **package** = reverse(base64({**data**}))
+                    *   **data**
+                        * Full data package
+                        * Min data package (***required)
+            *   **Example.**
+                *   Path
+                    *   **{server}/v1/regisToken/{apiKey}?token={package}**
+
     *   ##### **Method /v1/access/**
         *   Get token access, with used token refresh from authen. And get token access for access API.
             *   Token access has expired in 3 minutes.
