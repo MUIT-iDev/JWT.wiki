@@ -6,6 +6,7 @@
     *   [Category Client Authen](#category-client-authen)
         *   [Method Authen](#method-authen)
             *   [/adfs/v1/authen/](#adfsv1authen)
+            *   [/v1/regisToken/](#v1registokenapikey)
         *   [Method /v1/access/](#method-v1access)
         *   [Flow Authen](#flow-authen)
     *   [Category System Authen](#category-system-authen)
@@ -30,6 +31,8 @@
 ---
 
 *   ##### **Over all REST Method detail**
+
+
 
 <table>
   <tr>
@@ -68,8 +71,16 @@
    </td>
   </tr>
   <tr>
-   <td><strong>System Authen</strong>
+   <td rowspan="2"><strong>System Authen</strong>
    </td>
+   <td>/v1/regisToken/
+   </td>
+   <td colspan="2" >-
+   </td>
+   <td>token
+   </td>
+  </tr>
+<tr>
    <td>/v1/access/
    </td>
    <td colspan="2" >-
