@@ -178,6 +178,7 @@
     *   ##### **Method /v1/publickey/**
     *   ##### **Method /v1/publickeypem/**
         *   Get public key for verify signature token access.
+        *   [Document & libraries](https://jwt.io/libraries)
         *   **Package**
             *   Base64 all parameter, with “.” (dot).
             *   **tokenAccess**
