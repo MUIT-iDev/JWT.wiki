@@ -119,12 +119,16 @@
             *   **Example.**
                 *   Path
                     *   **server<span style="text-decoration:underline;">/adfs/v1/authen/{systemkey}</span>**
+                    *   **server<span style="text-decoration:underline;">/adfs/v1/authen/{systemkey}?option={optional}</span>**
                 *   Receive
                     *   you can custom path for receive token refresh.
                     *   {0} is Token refresh.
                     *   `http://localhost:8888/etc/#token={0}`
                     *   `http://domain.exp/token/{0}`
                     *   `http://your.domain/?token={0}`
+                    *   {1} is option (optional).
+                    *   `http://domain.exp/token/{0}/{1}`
+                    *   `http://your.domain/?token={0}&option={1}`
 
         *   ##### **/v1/regisToken/{apiKey}**
             *   Get token refresh.
