@@ -127,7 +127,7 @@
                     *   `http://domain.exp/token/{0}`
                     *   `http://your.domain/?token={0}`
                     *   {1} is option (optional).
-                    *   `http://localhost:8888/etc/#token={0}`
+                    *   `http://localhost:8888/etc/#token={0}&option={1}`
                     *   `http://domain.exp/token/{0}/{1}`
                     *   `http://your.domain/?token={0}&option={1}`
 
