@@ -9,6 +9,80 @@
   * path: {domain}/evlog/v1/add/{systempKey}/{traceId}
   * method: post
   * body:
+```json
+{
+  "level": "ERROR",
+  "type": "AUTHENTICATION",
+  "domain": "example.com",
+  "host": "server1.example.com",
+  "version": "1.0.0",
+  "mode": "PROD",
+  "serviceName": "AuthService",
+  "path": "/api/auth/login",
+  "method": "POST",
+  "requestIdentity": "user123",
+  "requestIp": "203.0.113.45",
+  "requestAuthen": false,
+  "requestUser": "john.doe",
+  "requestContext": {
+    "header": {
+      "User-Agent": "Mozilla/5.0",
+      "Authorization": "Bearer abcdef123456"
+    },
+    "query": {
+      "ref": "google"
+    },
+    "body": {
+      "username": "john.doe",
+      "password": "wrongpassword"
+    }
+  },
+  "responseStatus": false,
+  "responseStatusCode": 401,
+  "responseContext": null,
+  "responseMessage": "Authentication failed",
+  "responseException": {
+    "errorCode": "AUTH_001",
+    "errorMessage": "Invalid username or password",
+    "stackTrace": "at JWT.Model.AuthService.Login(...)"
+  },
+  "processDetail": [
+    "2025-02-05T12:34:56.123Z: Init process started",
+    "2025-02-05T12:34:56.200Z: Received login request",
+    "2025-02-05T12:34:56.300Z: User authentication failed"
+  ],
+  "processStart": "2025-02-05T12:34:56.123Z",
+  "processSuccess": null,
+  "processTimeMs": 177.0
+}
+```
+
+### คำอธิบายแต่ละฟิลด์และข้อมูลที่สามารถกรอกได้
+Field | ประเภทข้อมูล | คำอธิบาย | ค่าที่สามารถกรอกได้
+-- | -- | -- | --
+level | string | ระดับของ Log | "TRACE", "DEBUG", "INFO", "WARN", "ERROR", "FATAL"
+type | string | ประเภทของเหตุการณ์ที่เกิดขึ้น | "USER_ACTION", "API_CALL", "AUTHENTICATION", "DATABASE_QUERY", "PERFORMANCE_METRIC", "SECURITY_EVENT", "SYSTEM_EVENT", "ERROR_LOG", "INTEGRATION_EVENT", "AUDIT_LOG"
+domain | string | ชื่อโดเมนของระบบที่เรียกใช้งาน | "example.com", "api.example.com"
+host | string | ชื่อโฮสต์หรือ IP ของเครื่องที่เรียกใช้งาน | "192.168.1.100", "server1.example.com"
+version | string | เวอร์ชันของระบบ | "1.0.0", "v2.3-beta"
+mode | string | โหมดการทำงานของระบบ | "DEV", "TEST", "STAGING", "PROD"
+serviceName | string | ชื่อของบริการหรือ API ที่ถูกเรียกใช้ | "UserService", "PaymentService"
+path | string (nullable) | เส้นทาง API ที่ถูกเรียกใช้ | "/api/users/login", "/v1/payments"
+method | string (nullable) | HTTP Method ที่ใช้เรียก API | "GET", "POST", "PUT", "DELETE"
+requestIdentity | string (nullable) | รหัสของคำขอที่ใช้ระบุเอกลักษณ์ | "user123", "txn-7890"
+requestIp | string (nullable) | IP Address ของผู้ใช้ที่ทำคำขอ | "192.168.1.100", "203.0.113.45"
+requestAuthen | boolean | สถานะการยืนยันตัวตนของผู้ใช้ | true, false
+requestUser | string (nullable) | ชื่อหรือ ID ของผู้ใช้ที่ทำคำขอ | "john.doe", "user_5678"
+requestContext | object | ข้อมูลเพิ่มเติมเกี่ยวกับคำขอ | ดูรายละเอียดด้านล่าง
+responseStatus | boolean | สถานะของการตอบกลับ | true (สำเร็จ), false (ล้มเหลว)
+responseStatusCode | integer | HTTP Status Code ของการตอบกลับ | 200, 400, 401, 500
+responseContext | object (nullable) | เนื้อหาการตอบกลับเพิ่มเติม | { "token": "abcdef123456" }
+responseMessage | string (nullable) | ข้อความอธิบายผลลัพธ์ | "Login successful", "User not found"
+responseException | object (nullable) | ข้อมูลข้อผิดพลาดกรณีมี Exception | ดูรายละเอียดด้านล่าง
+processDetail | list<string> | รายละเอียดของการประมวลผลแต่ละขั้นตอน | ["2025-02-05T12:34:56.123Z: Init process started", "2025-02-05T12:34:56.300Z: Authenticated user successfully"]
+processStart | string (ISO 8601) | เวลาที่เริ่มกระบวนการ | "2025-02-05T12:34:56.123Z"
+processSuccess | string (ISO 8601) (nullable) | เวลาที่กระบวนการสำเร็จ | "2025-02-05T12:34:56.456Z"
+processTimeMs | double | เวลาที่ใช้ในการประมวลผล (ms) | 333.0, 1500.5
 
 ## Log Level
 `Log Level` เป็นระดับความสำคัญของ Log ซึ่งช่วยให้เราสามารถกรองและจัดลำดับความสำคัญของ Log ได้อย่างมีประสิทธิภาพ โดยทั่วไปมี 6 ระดับหลัก ๆ ดังนี้:
