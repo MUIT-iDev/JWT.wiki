@@ -1,5 +1,15 @@
 # Event Log
 
+# Quick Start
+
+## Topic
+* addEventLog
+
+## addEventLog
+  * path: {domain}/evlog/v1/add/{systempKey}/{traceId}
+  * method: post
+  * body:
+
 ## Log Level
 `Log Level` เป็นระดับความสำคัญของ Log ซึ่งช่วยให้เราสามารถกรองและจัดลำดับความสำคัญของ Log ได้อย่างมีประสิทธิภาพ โดยทั่วไปมี 6 ระดับหลัก ๆ ดังนี้:
 Log Level | ความสำคัญ | คำอธิบาย
@@ -60,9 +70,51 @@ Event Type | คำอธิบาย | ตัวอย่าง``
 * **SECURITY_EVENT** – ปัญหาด้านความปลอดภัย
 * **ERROR_LOG** – ข้อผิดพลาดที่เกิดขึ้นในระบบ
 
-# Quick Start
+## Correlation ID vs Trace ID ต่างกันอย่างไร?
+ในระบบ Distributed Logging หรือ Microservices, เรามักจะใช้ Correlation ID และ Trace ID เพื่อติดตาม Request ข้ามระบบ และ วิเคราะห์ปัญหาได้ง่ายขึ้น แต่ทั้งสองค่ามีบทบาทที่แตกต่างกัน:
 
-## Topic
-* setEventLog
+### Correlation ID คืออะไร?
+* ใช้เพื่อติดตาม Request ทั้งหมดที่เกี่ยวข้องกัน ผ่านหลายระบบ
+* ใช้เมื่อ Request หนึ่งมีหลาย Sub-Requests หรือทำงานข้ามหลายบริการ
+* ทุก Log ที่เกี่ยวข้องกับ Request เดียวกัน จะใช้ `Correlation ID` เดียวกัน
 
-## setEventLog
+#### ตัวอย่างการใช้ Correlation ID
+1. User กด Checkout (Frontend สร้าง `Correlation ID`)
+1. Frontend เรียก API Payment → `Correlation ID` ถูกส่งไปยัง Backend
+1. Backend สร้าง Transaction และเรียก External Payment Gateway
+1. Payment Gateway ดำเนินการสำเร็จ → ส่ง Response กลับมา
+1. Backend ตอบกลับไปยัง Frontend
+1. ทุก Log ที่เกิดขึ้นระหว่าง Request นี้จะมี `Correlation ID` เดียวกัน
+
+### Trace ID คืออะไร?
+* ใช้เพื่อติดตามการทำงานภายในแต่ละระบบ (Microservices, Database, Queue, etc.)
+* มักใช้ร่วมกับ Distributed Tracing Tools เช่น Jaeger, Zipkin, AWS X-Ray
+* `Trace ID` ถูกสร้างขึ้นเมื่อมี Request เข้ามา และแต่ละ Service จะมี `Span ID` แยกกัน
+
+#### ตัวอย่างการใช้ Trace ID
+1. Frontend เรียก API Payment (สร้าง `Trace ID`)
+1. Backend สร้าง Transaction และเรียก Payment Gateway
+1. Database บันทึกข้อมูล → สร้าง `Span ID` แยกกัน
+1. ทุกระบบสามารถใช้ `Trace ID` เพื่อติดตามได้ว่า Request ใช้เวลาส่วนไหนมากที่สุด
+
+## สรุปความแตกต่างระหว่าง Correlation ID และ Trace ID
+คุณสมบัติ | Correlation ID | Trace ID
+-- | -- | --
+หน้าที่หลัก | ติดตาม Request ทั้งหมด ที่เกี่ยวข้องกัน | ติดตาม Request ภายในระบบเดียวกัน
+ใครเป็นคนสร้าง | Frontend หรือ API Gateway | แต่ละ Service สร้างของตัวเอง
+ใช้ทำอะไร? | Debug และ Tracking Request ข้ามระบบ | วิเคราะห์ Performance และ Distributed Tracing
+อยู่ใน Log อะไร? | API Calls, Business Logic | Database, Internal Service, Queue Processing
+สามารถใช้ร่วมกันได้ไหม? | ✅ ใช่ | ✅ ใช่
+
+
+## ตัวอย่างใช้งานร่วมกัน
+Service | Correlation ID | Trace ID
+-- | -- | --
+Frontend (User Clicks Checkout) | corr-123456 | trace-abc123
+API Gateway (Pass Request to Backend) | corr-123456 | trace-def456
+Order Service (Create Order) | corr-123456 | trace-ghi789
+Payment Service (Process Payment) | corr-123456 | trace-jkl012
+Database (Insert Transaction Record) | corr-123456 | trace-mno345
+
+* ทุกระบบมี `Correlation ID` เดียวกัน (`corr-123456`)
+* แต่ละระบบสร้าง `Trace ID` ของตัวเอง เพื่อใช้ในการ Tracing ภายใน
