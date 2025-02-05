@@ -59,3 +59,10 @@ Event Type | คำอธิบาย | ตัวอย่าง``
 * **DATABASE_QUERY** – การใช้ฐานข้อมูล
 * **SECURITY_EVENT** – ปัญหาด้านความปลอดภัย
 * **ERROR_LOG** – ข้อผิดพลาดที่เกิดขึ้นในระบบ
+
+# Quick Start
+
+## Topic
+* setEventLog
+
+## setEventLog
