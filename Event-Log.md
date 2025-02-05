@@ -6,7 +6,9 @@
 * addEventLog
 
 ## addEventLog
-  * path: {domain}/evlog/v1/add/{systempKey}/{traceId}
+  * path: {domain}/evlog/v1/add/{systempId}/{correlationId}
+    * systempId: UUID
+    * correlationId: UUID
   * method: post
   * body:
 ```json
