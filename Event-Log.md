@@ -121,12 +121,8 @@ Database (Insert Transaction Record) | corr-123456 | trace-mno345
 
 ## Ref
 1. BetterStack - Log Levels Explained https://betterstack.com/community/guides/logging/log-levels-explained
-1. Cloudflare - What are Log Levels? https://www.cloudflare.com/learning/performance/what-are-log-levels
-1. IBM - Logging Best Practices https://www.ibm.com/docs/en/cloud-pak-system/2.3.3?topic=logging-best-practices
 1. BetterStack - Logging for Microservices https://betterstack.com/community/guides/logging/logging-microservices
 1. CrowdStrike - Centralized Logging Best Practices https://www.crowdstrike.com/en-us/cybersecurity-101/next-gen-siem/centralized-logging
 1. Splunk - Centralized Logging https://www.splunk.com/en_us/blog/learn/centralized-logging.html
 1. Elastic Common Schema (ECS) - Standard Logging Fields https://www.elastic.co/guide/en/ecs/current/ecs-field-reference.html
-1. AWS - Best Practices for Centralized Logging on AWS https://aws.amazon.com/blogs/mt/best-practices-for-centralized-logging-on-aws
 1. Google Cloud - Logging Overview https://cloud.google.com/logging/docs/overview
-1. Microsoft Azure - Logging & Monitoring Best Practices https://learn.microsoft.com/en-us/azure/azure-monitor/essentials/logs-overview
