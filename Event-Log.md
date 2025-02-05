@@ -1,5 +1,3 @@
-# Event Log
-
 # Quick Start
 
 ## Topic
@@ -85,6 +83,8 @@ processDetail | list<string> | รายละเอียดของการ�
 processStart | string (ISO 8601) | เวลาที่เริ่มกระบวนการ | "2025-02-05T12:34:56.123Z"
 processSuccess | string (ISO 8601) (nullable) | เวลาที่กระบวนการสำเร็จ | "2025-02-05T12:34:56.456Z"
 processTimeMs | double | เวลาที่ใช้ในการประมวลผล (ms) | 333.0, 1500.5
+
+# Description
 
 ## Log Level
 `Log Level` เป็นระดับความสำคัญของ Log ซึ่งช่วยให้เราสามารถกรองและจัดลำดับความสำคัญของ Log ได้อย่างมีประสิทธิภาพ โดยทั่วไปมี 6 ระดับหลัก ๆ ดังนี้:
