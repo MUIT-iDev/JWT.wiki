@@ -69,7 +69,7 @@ mode | string | โหมดการทำงานของระบบ | "DEV
 serviceName | string | ชื่อของบริการหรือ API ที่ถูกเรียกใช้ | "UserService", "PaymentService"
 path | string (nullable) | เส้นทาง API ที่ถูกเรียกใช้ | "/api/users/login", "/v1/payments"
 method | string (nullable) | HTTP Method ที่ใช้เรียก API | "GET", "POST", "PUT", "DELETE"
-requestIdentity | string (nullable) | รหัสของคำขอที่ใช้ระบุเอกลักษณ์ | "user123", "txn-7890"
+requestIdentity | string (nullable) | รหัสของคำขอที่ใช้ระบุเอกลักษณ์ | "deviceId","user123", "txn-7890"
 requestIp | string (nullable) | IP Address ของผู้ใช้ที่ทำคำขอ | "192.168.1.100", "203.0.113.45"
 requestAuthen | boolean | สถานะการยืนยันตัวตนของผู้ใช้ | true, false
 requestUser | string (nullable) | ชื่อหรือ ID ของผู้ใช้ที่ทำคำขอ | "john.doe", "user_5678"
