@@ -18,7 +18,7 @@
   "version": "1.0.0",
   "mode": "PROD",
   "serviceName": "AuthService",
-  "path": "/api/auth/login",
+  "path": "/api/user/add",
   "method": "POST",
   "requestIdentity": "user123",
   "requestIp": "203.0.113.45",
@@ -34,7 +34,8 @@
     },
     "body": {
       "username": "john.doe",
-      "password": "wrongpassword"
+      "action": "create",
+      "data": ["asdf","zxcv"]
     }
   },
   "responseStatus": false,
