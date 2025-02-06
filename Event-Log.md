@@ -85,6 +85,11 @@ processStart | string (ISO 8601) | เวลาที่เริ่มกระ
 processSuccess | string (ISO 8601) (nullable) | เวลาที่กระบวนการสำเร็จ | "2025-02-05T12:34:56.456Z"
 processTimeMs | double | เวลาที่ใช้ในการประมวลผล (ms) | 333.0, 1500.5
 
+#### โครงสร้าง `requestContext`
+* `header`: Header ของคำขอ HTTP เช่น `"User-Agent"`, `"Authorization"`
+* `query`: พารามิเตอร์ที่ส่งมากับ URL เช่น `?ref=google`
+* `body`: ข้อมูลที่ถูกส่งมาใน `POST`, `PUT` หรือ `PATCH`
+
 # Description
 
 ## Log Level
