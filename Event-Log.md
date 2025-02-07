@@ -11,7 +11,7 @@
   * body:
 ```json
 {
-  "level": "ERROR",
+  "level": "INFO",
   "type": "AUTHENTICATION",
   "traceId": "5aec0e4c-79f3-487b-8b4a-0f049207623b",
   "domain": "example.com",
@@ -39,9 +39,17 @@
       "data": ["asdf","zxcv"]
     }
   },
-  "responseStatus": false,
-  "responseStatusCode": 401,
-  "responseContext": null,
+  "responseStatus": true,
+  "responseStatusCode": 200,
+  "responseContext": {
+    "processId": "45aa514d-aaff-40be-9677-9d21a51a9de5",
+    "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
+    "hostAddress": "10.43.4.248",
+    "hostName": "10.43.4.248",
+    "browserName": "Chrome",
+    "browserVersion": "132.0",
+    "browserType": "Chrome132"
+  },
   "responseMessage": "Authentication failed",
   "responseException": {
     "errorCode": "AUTH_001",
@@ -54,7 +62,7 @@
     "2025-02-05T12:34:56.300Z: User authentication failed"
   ],
   "processStart": "2025-02-05T12:34:56.123Z",
-  "processSuccess": null,
+  "processSuccess": "2025-02-05T12:34:56.300Z",
   "processTimeMs": 177.0
 }
 ```
