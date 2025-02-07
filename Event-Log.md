@@ -13,6 +13,7 @@
 {
   "level": "ERROR",
   "type": "AUTHENTICATION",
+  "traceId": "5aec0e4c-79f3-487b-8b4a-0f049207623b",
   "domain": "example.com",
   "host": "server1.example.com",
   "version": "1.0.0",
