@@ -5,7 +5,7 @@
 
 ## addEventLog
   * path: {domain}/evlog/v1/add/{systempKey}/{correlationUUID}
-    * systempId: UUID
+    * systempId: String
     * correlationId: UUID
   * method: post
   * body:
