@@ -118,20 +118,19 @@
                     *   System Key.
             *   **Example.**
                 *   Path
-                    *   **server<span style="text-decoration:underline;">/adfs/v1/authen/{systemkey}</span>**
-                    *   **server<span style="text-decoration:underline;">/adfs/v1/authen/{systemkey}?option={optional}</span>**
-                    *   **server<span style="text-decoration:underline;">/adfs/v1/authen/{systemkey}?correlationId={correlationId}</span>**
-                    *   **server<span style="text-decoration:underline;">/adfs/v1/authen/{systemkey}?correlationId={correlationId}&option={optional}</span>**
+                    *   **server<span style="text-decoration:underline;">/adfs/v1/authen/{systemkey}?correlationId={UUID}</span>**
+                    *   **server<span style="text-decoration:underline;">/adfs/v1/authen/{systemkey}?correlationId={UUID}&option={optional}</span>**
                 *   Receive
                     *   you can custom path for receive token refresh and or option.
                     *   {0} is Token refresh.
-                    *   `http://localhost:8888/etc/#token={0}`
-                    *   `http://domain.exp/token/{0}`
-                    *   `http://your.domain/?token={0}`
-                    *   {1} is option (optional: string empty).
-                    *   `http://localhost:8888/etc/#token={0}&option={1}`
+                    *   {1} is correlationId.
+                    *   {2} is option (optional: string empty).
+                    *   `http://localhost:8888/etc/#token={0}&correlationId={1}`
                     *   `http://domain.exp/token/{0}/{1}`
-                    *   `http://your.domain/?token={0}&option={1}`
+                    *   `http://your.domain/?token={0}&correlationId={1}`
+                    *   `http://localhost:8888/etc/#token={0}&correlationId={1}&option={2}`
+                    *   `http://domain.exp/token/{0}/{1}/{2}`
+                    *   `http://your.domain/?token={0}&correlationId={1}&option={2}`
 
         *   ##### **/v1/regisToken/{apiKey}**
             *   Get token refresh.
