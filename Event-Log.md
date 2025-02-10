@@ -2,6 +2,7 @@
 
 ## ชื่อกลาง `correlationId` ที่ระบบใช้งานร่วมกัน
 * ขึ้นอยู่กับ service ตกลงร่วมกัน
+* url route: `/{correlationId}`
 * url query: `?correlationId={correlationId}`
 * url tag: `#correlationId={correlationId}`
 * header: `{correlationId:{correlationId}}`
