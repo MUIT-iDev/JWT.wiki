@@ -1,6 +1,11 @@
 # Quick Start
 
-`?correlationId={correlationId}`
+## ชื่อกลาง `correlationId` ที่ระบบใช้งานร่วมกัน
+* ขึ้นอยู่กับ service ตกลงร่วมกัน
+* url query: `?correlationId={correlationId}`
+* url tag: `#correlationId={correlationId}`
+* header: `{correlationId:{correlationId}}`
+* body: `{correlationId:{correlationId}}`
 
 ## Topic
 * [Add Event Log](#add-event-log)
