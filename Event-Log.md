@@ -1,11 +1,14 @@
 # Quick Start
 
 ## Topic
-* addEventLog
+* Add Event Log
+* Get Event Log by ProcessId
+* Get Event Log by CorrelationId
+* Get Event Log by systemKey
 
-## addEventLog
+## Add Event Log
   * path: {domain}/evlog/v1/add/{systempKey}/{correlationUUID}
-    * systempId: String
+    * systempKey: String
     * correlationId: UUID
   * method: post
   * body:
@@ -98,6 +101,23 @@ processTimeMs | double | เวลาที่ใช้ในการประ�
 * `header`: Header ของคำขอ HTTP เช่น `"User-Agent"`, `"Authorization"`
 * `query`: พารามิเตอร์ที่ส่งมากับ URL เช่น `?ref=google`
 * `body`: ข้อมูลที่ถูกส่งมาใน `POST`, `PUT` หรือ `PATCH`
+
+## Get Event Log by ProcessId
+  * path: {domain}/evlog/v1/processId/{systempKey}/{processId}
+    * systempKey: String
+    * processId: UUID
+  * method: get
+
+## Get Event Log by CorrelationId
+  * path: {domain}/evlog/v1/correlationId/{systempKey}/{correlationId}
+    * systempKey: String
+    * correlationId: UUID
+  * method: get
+
+## Get Event Log by systemKey
+  * path: {domain}/evlog/v1/system/{systempKey}
+    * systempKey: String
+  * method: get
 
 # Description
 
