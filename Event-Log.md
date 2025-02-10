@@ -5,6 +5,7 @@
 * [Get Event Log by ProcessId](#get-event-log-by-processid)
 * [Get Event Log by CorrelationId](#get-event-log-by-correlationid)
 * [Get Event Log by systemKey](#get-event-log-by-systemkey)
+* [Description](#description)
 
 ## Add Event Log
   * path: {domain}/evlog/v1/add/{systempKey}/{correlationUUID}
