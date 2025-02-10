@@ -1,5 +1,7 @@
 # Quick Start
 
+`?correlationId={correlationId}`
+
 ## Topic
 * [Add Event Log](#add-event-log)
 * [Get Event Log by ProcessId](#get-event-log-by-processid)
