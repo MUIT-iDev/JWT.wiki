@@ -120,6 +120,8 @@
                 *   Path
                     *   **server<span style="text-decoration:underline;">/adfs/v1/authen/{systemkey}</span>**
                     *   **server<span style="text-decoration:underline;">/adfs/v1/authen/{systemkey}?option={optional}</span>**
+                    *   **server<span style="text-decoration:underline;">/adfs/v1/authen/{systemkey}?correlationId={correlationId}</span>**
+                    *   **server<span style="text-decoration:underline;">/adfs/v1/authen/{systemkey}?correlationId={correlationId}&option={optional}</span>**
                 *   Receive
                     *   you can custom path for receive token refresh and or option.
                     *   {0} is Token refresh.
