@@ -8,7 +8,7 @@
 * [Description](#description)
 
 ## Add Event Log
-  * path: {domain}/evlog/v1/add/{systempKey}/{correlationUUID}
+  * path: {domain}/evlog/v1/add/{systempKey}/{correlationId}
     * systempKey: String
     * correlationId: UUID
   * method: post
