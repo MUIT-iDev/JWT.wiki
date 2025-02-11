@@ -91,7 +91,7 @@ version | string | `Required🔴` เวอร์ชันของระบบ 
 mode | string | `Required🔴` โหมดการทำงานของระบบ | "DEV", "TEST", "STAGING", "PROD", "QAS", "PRD"
 serviceName | string | `Required🔴` ชื่อของบริการหรือ API ที่ถูกเรียกใช้ | "UserService", "PaymentService"
 path | string (nullable) | เส้นทาง API ที่ถูกเรียกใช้ | "/api/users/login", "/v1/payments"
-method | string (nullable) | HTTP Method ที่ใช้เรียก API | "GET", "POST", "PUT", "DELETE"
+method | string (nullable) | HTTP Method ที่ใช้เรียก API | "GET", "POST", "PUT", "DELETE", "PATCH", "HEAD", "OPTIONS"
 requestIdentity | string (nullable) | รหัสของคำขอที่ใช้ระบุเอกลักษณ์ | "deviceId","user123", "txn-7890"
 requestIp | string (nullable) | IP Address ของผู้ใช้ที่ทำคำขอ | "192.168.1.100", "203.0.113.45"
 requestAuthen | boolean | สถานะการยืนยันตัวตนของผู้ใช้ | true, false
