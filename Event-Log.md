@@ -88,7 +88,7 @@ traceId | string | `Required🔴` UUID ProcessId ของระบบ | "5aec0e
 domain | string | `Required🔴` ชื่อโดเมนของระบบที่เรียกใช้งาน | "example.com", "api.example.com"
 host | string | ชื่อโฮสต์หรือ IP ของเครื่องที่เรียกใช้งาน | "192.168.1.100", "server1.example.com"
 version | string | `Required🔴` เวอร์ชันของระบบ | "1.0.0", "v2.3-beta"
-mode | string | `Required🔴` โหมดการทำงานของระบบ | "DEV", "TEST", "STAGING", "PROD"
+mode | string | `Required🔴` โหมดการทำงานของระบบ | "DEV", "TEST", "STAGING", "PROD", "QAS", "PRD"
 serviceName | string | `Required🔴` ชื่อของบริการหรือ API ที่ถูกเรียกใช้ | "UserService", "PaymentService"
 path | string (nullable) | เส้นทาง API ที่ถูกเรียกใช้ | "/api/users/login", "/v1/payments"
 method | string (nullable) | HTTP Method ที่ใช้เรียก API | "GET", "POST", "PUT", "DELETE"
