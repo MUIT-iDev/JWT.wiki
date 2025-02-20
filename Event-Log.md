@@ -13,6 +13,7 @@
 * [Get Event Log by ProcessId](#get-event-log-by-processid)
 * [Get Event Log by CorrelationId](#get-event-log-by-correlationid)
 * [Get Event Log by systemKey](#get-event-log-by-systemkey)
+* [Get Analytic by systemKey](#get-analytic-by-systemkey)
 * [Example Get](https://mini-app.mahidol.ac.th/app/event-log/main-67a9c4bc4336267b38387992)
 * [Description](#description)
 
@@ -130,6 +131,13 @@ processTimeMs | double | `Required🔴` เวลาที่ใช้ในก�
     * systempKey: String
     * perpage: int default 10 (optional)
     * perpage: int default 1 (optional)
+  * method: get
+
+## Get Analytic by systemKey
+  * path: {domain}/evlog/v1/system/{systempKey}/analytic?day={day}&date={date}
+    * systempKey: String
+    * day: int default 7 (optional)
+    * date: date default date now (yyyy-mm-dd) (optional)
   * method: get
 
 # Description
