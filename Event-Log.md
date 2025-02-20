@@ -136,7 +136,7 @@ processTimeMs | double | `Required🔴` เวลาที่ใช้ในก�
 ## Get Analytic by systemKey
   * path: {domain}/evlog/v1/system/{systempKey}/analytic?day={day}&date={date}
     * systempKey: String
-    * day: int default 7 (optional)
+    * day: int default 7 day before (optional)
     * date: date default date now (yyyy-mm-dd) (optional)
   * method: get
 
