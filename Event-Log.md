@@ -29,54 +29,11 @@
   "type": "AUTHENTICATION",
   "traceId": "5aec0e4c-79f3-487b-8b4a-0f049207623b",
   "domain": "example.com",
-  "host": "server1.example.com",
   "version": "1.0.0",
   "mode": "PROD",
   "serviceName": "AuthService",
-  "path": "/api/user/add",
-  "method": "POST",
-  "requestIdentity": "user123",
-  "requestIp": "203.0.113.45",
-  "requestAuthen": false,
-  "requestUser": "john.doe",
-  "requestContext": {
-    "header": {
-      "User-Agent": "Mozilla/5.0",
-      "Authorization": "Bearer abcdef123456"
-    },
-    "query": {
-      "ref": "google"
-    },
-    "body": {
-      "username": "john.doe",
-      "action": "create",
-      "data": ["asdf","zxcv"]
-    }
-  },
-  "responseStatus": true,
-  "responseStatusCode": 200,
-  "responseContext": {
-    "processId": "45aa514d-aaff-40be-9677-9d21a51a9de5",
-    "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
-    "hostAddress": "10.43.4.248",
-    "hostName": "10.43.4.248",
-    "browserName": "Chrome",
-    "browserVersion": "132.0",
-    "browserType": "Chrome132"
-  },
   "responseMessage": "Authentication failed",
-  "responseException": {
-    "errorCode": "AUTH_001",
-    "errorMessage": "Invalid username or password",
-    "stackTrace": "at JWT.Model.AuthService.Login(...)"
-  },
-  "processDetail": [
-    "2025-02-05T12:34:56.123Z: Init process started",
-    "2025-02-05T12:34:56.200Z: Received login request",
-    "2025-02-05T12:34:56.300Z: User authentication failed"
-  ],
   "processStart": "2025-02-05T12:34:56.123Z",
-  "processSuccess": "2025-02-05T12:34:56.300Z",
   "processTimeMs": 177.0
 }
 ```
