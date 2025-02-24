@@ -113,7 +113,7 @@ requestIdentity | string (nullable) | รหัสของคำขอที่
 requestIp | string (nullable) | IP Address ของผู้ใช้ที่ทำคำขอ | "192.168.1.100", "203.0.113.45"
 requestAuthen | boolean | สถานะการยืนยันตัวตนของผู้ใช้ | true, false
 requestUser | string (nullable) | ชื่อหรือ ID ของผู้ใช้ที่ทำคำขอ | "john.doe", "user_5678"
-requestContext | object | ข้อมูลเพิ่มเติมเกี่ยวกับคำขอ `Optional important⭐⭐⭐` | ดูรายละเอียดด้านล่าง
+requestContext | object | ข้อมูลเพิ่มเติมเกี่ยวกับคำขอ `Optional important📌📌📌` | ดูรายละเอียดด้านล่าง
 responseStatus | boolean | สถานะของการตอบกลับ | true (สำเร็จ), false (ล้มเหลว)
 responseStatusCode | integer | HTTP Status Code ของการตอบกลับ | 200, 400, 401, 500
 responseContext | object (nullable) | เนื้อหาการตอบกลับเพิ่มเติม | { "token": "abcdef123456" }
