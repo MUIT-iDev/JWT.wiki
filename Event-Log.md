@@ -156,6 +156,48 @@ processTimeMs | double | `Required🔴` เวลาที่ใช้ในก�
     * day: int default 7 day before (optional)
     * date: date default date now (yyyy-mm-dd) (optional)
   * method: get
+```json
+{
+  "content": [
+    {
+      "date": "2025-02-26T22:00:00",
+      "level": "INFO",
+      "mode": "PRD",
+      "serviceName": "JWT",
+      "responseStatusCode": 200,
+      "TransactionAll": 100,
+      "TimeMsTotal": 6416,
+      "TimeMsMin": 5,
+      "TimeMsMax": 211,
+      "TimeMsAvg": 64.16
+    },
+    {
+      "date": "2025-02-26T21:00:00",
+      "level": "INFO",
+      "mode": "PRD",
+      "serviceName": "JWT",
+      "responseStatusCode": 200,
+      "TransactionAll": 242,
+      "TimeMsTotal": 16865,
+      "TimeMsMin": 4,
+      "TimeMsMax": 373,
+      "TimeMsAvg": 69.6900826446281
+    },
+    {
+      "date": "2025-02-26T20:00:00",
+      "level": "INFO",
+      "mode": "PRD",
+      "serviceName": "JWT",
+      "responseStatusCode": 200,
+      "TransactionAll": 211,
+      "TimeMsTotal": 14661,
+      "TimeMsMin": 4,
+      "TimeMsMax": 167,
+      "TimeMsAvg": 69.48341232227489
+    }
+  ],
+}
+```
 
 # Description
 
