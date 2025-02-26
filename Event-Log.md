@@ -181,19 +181,7 @@ processTimeMs | double | `Required🔴` เวลาที่ใช้ในก�
       "TimeMsTotal": 16865,
       "TimeMsMin": 4,
       "TimeMsMax": 373,
-      "TimeMsAvg": 69.6900826446281
-    },
-    {
-      "date": "2025-02-26T20:00:00",
-      "level": "INFO",
-      "mode": "PRD",
-      "serviceName": "JWT",
-      "responseStatusCode": 200,
-      "TransactionAll": 211,
-      "TimeMsTotal": 14661,
-      "TimeMsMin": 4,
-      "TimeMsMax": 167,
-      "TimeMsAvg": 69.48341232227489
+      "TimeMsAvg": 69.69
     }
   ],
 }
