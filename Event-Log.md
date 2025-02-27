@@ -171,36 +171,6 @@ processTimeMs | double | `Required🔴` เวลาที่ใช้ในก�
               "gzip, deflate"
             ]
           },
-          {
-            "Key": "Host",
-            "Value": [
-              "jwt.mahidol.ac.th"
-            ]
-          },
-          {
-            "Key": "User-Agent",
-            "Value": [
-              "Http Client v1"
-            ]
-          },
-          {
-            "Key": "X-Forwarded-For",
-            "Value": [
-              "10.41.xx.xx"
-            ]
-          },
-          {
-            "Key": "package",
-            "Value": [
-              "WIxOQ=="
-            ]
-          },
-          {
-            "Key": "X-Forwarded-Proto",
-            "Value": [
-              "https"
-            ]
-          }
         ],
         "query": null,
         "body": null
