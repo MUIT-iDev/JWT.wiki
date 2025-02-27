@@ -223,7 +223,7 @@ processTimeMs | double | `Required🔴` เวลาที่ใช้ในก�
       "host": "JWT: ::1,10.41.118.11",
       "version": "202502261634-2025.3.1",
       "serviceName": "JWT",
-      "path": "/v1/publickey",
+      "path": "/v1/xxyyzz",
       "requestIdentity": "0e888a1c34ccb2e3dec3e2967aa69735754c82865e226be2ab0f0bce7fc0b5d7",
       "requestIp": "10.41.xx.xx",
       "requestAuthen": true,
