@@ -151,6 +151,7 @@ processTimeMs | double | `Required🔴` เวลาที่ใช้ในก�
   * method: get
 ```json
 {
+  "__message": "content same Get Event Log by ProcessId, CorrelationId and systemKey",
   "content": [
     {
       "level": "INFO",
