@@ -149,6 +149,95 @@ processTimeMs | double | `Required🔴` เวลาที่ใช้ในก�
     * perpage: int default 1000 (optional)
     * page: int default 1 (optional)
   * method: get
+```json
+{
+  "content": [
+    {
+      "level": "INFO",
+      "type": "API_CALL",
+      "mode": "PRD",
+      "method": "GET",
+      "requestContext": {
+        "header": [
+          {
+            "Key": "Accept",
+            "Value": [
+              "application/json;q=1"
+            ]
+          },
+          {
+            "Key": "Accept-Encoding",
+            "Value": [
+              "gzip, deflate"
+            ]
+          },
+          {
+            "Key": "Host",
+            "Value": [
+              "jwt.mahidol.ac.th"
+            ]
+          },
+          {
+            "Key": "User-Agent",
+            "Value": [
+              "Http Client v1"
+            ]
+          },
+          {
+            "Key": "X-Forwarded-For",
+            "Value": [
+              "10.41.xx.xx"
+            ]
+          },
+          {
+            "Key": "package",
+            "Value": [
+              "WIxOQ=="
+            ]
+          },
+          {
+            "Key": "X-Forwarded-Proto",
+            "Value": [
+              "https"
+            ]
+          }
+        ],
+        "query": null,
+        "body": null
+      },
+      "responseContext": "publickey",
+      "responseException": null,
+      "processDetail": [
+        "2025-02-27 17:37:13.964: version1Control.publickey init [version1Control.publickey]",
+        "2025-02-27 17:37:13.964: version1Control process [version1Control]",
+        "2025-02-27 17:37:13.964: checkInitSystemKey init",
+        "2025-02-27 17:37:13.964: checkInitSystemKey process",
+        "2025-02-27 17:37:13.980: checkInitSystemKey success",
+        "2025-02-27 17:37:14.011: version1Control.publickey success [version1Control.publickey]"
+      ],
+      "id": "4587096f-0472-490a-ba79-2946fc6fdd9c",
+      "createDate": "2025-02-27T17:37:14.043",
+      "correlation": "e72b0135-a0d2-480d-bbd3-4d268ca7b3dc",
+      "traceId": "e72b0135-a0d2-480d-bbd3-4d268ca7b3dc",
+      "domain": "jwt.mahidol.ac.th",
+      "host": "JWT: ::1,10.41.118.11",
+      "version": "202502261634-2025.3.1",
+      "serviceName": "JWT",
+      "path": "/v1/publickey",
+      "requestIdentity": "0e888a1c34ccb2e3dec3e2967aa69735754c82865e226be2ab0f0bce7fc0b5d7",
+      "requestIp": "10.41.xx.xx",
+      "requestAuthen": true,
+      "requestUser": "flextime",
+      "responseStatus": true,
+      "responseStatusCode": 200,
+      "responseMessage": "v1 publickey success",
+      "processStart": "2025-02-27T17:37:13.967",
+      "processSuccess": "2025-02-27T17:37:14.013",
+      "processTimeMs": 48
+    }
+  ]
+}
+```
 
 ## Get Analytic by systemKey
   * path: {domain}/evlog/v1/system/{systempKey}/analytic?day={day}&date={date}
