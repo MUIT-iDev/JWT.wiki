@@ -180,12 +180,12 @@ processTimeMs | double | `Required🔴` เวลาที่ใช้ในก�
       "responseContext": "xxyyzz",
       "responseException": null,
       "processDetail": [
-        "2025-02-27 17:37:13.964: version1Control.xxyyzz init [version1Control.publickey]",
+        "2025-02-27 17:37:13.964: version1Control.xxyyzz init [version1Control.xxyyzz]",
         "2025-02-27 17:37:13.964: version1Control process [version1Control]",
         "2025-02-27 17:37:13.964: checkInitSystemKey init",
         "2025-02-27 17:37:13.964: checkInitSystemKey process",
         "2025-02-27 17:37:13.980: checkInitSystemKey success",
-        "2025-02-27 17:37:14.011: version1Control.xxyyzz success [version1Control.publickey]"
+        "2025-02-27 17:37:14.011: version1Control.xxyyzz success [version1Control.xxyyzz]"
       ],
       "id": "4587096f-0472-490a-ba79-2946fcxxyyzz",
       "createDate": "2025-02-27T17:37:14.043",
