@@ -9,7 +9,7 @@
 * body: `{correlationId:{correlationId}}`
 
 ## Topic
-* [Add Event Log](#add-event-log)
+* [Add Event Log ⭐⭐⭐](#add-event-log)
 * [Get Event Log by ProcessId](#get-event-log-by-processid)
 * [Get Event Log by CorrelationId](#get-event-log-by-correlationid)
 * [Get Event Log by systemKey](#get-event-log-by-systemkey)
