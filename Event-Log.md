@@ -13,7 +13,8 @@
 * [Get Event Log by ProcessId](#get-event-log-by-processid)
 * [Get Event Log by CorrelationId](#get-event-log-by-correlationid)
 * [Get Event Log by systemKey](#get-event-log-by-systemkey)
-* [Get Analytic by systemKey](#get-analytic-by-systemkey)
+* [Get Analytic by systemKey (Hour)](get-analytic-by-systemkey-hour)
+* [Get Analytic by systemKey (Minutes)](#get-analytic-by-systemkey-minutes)
 * [Example Get](https://mini-app.mahidol.ac.th/app/event-log/main-67a9c4bc4336267b38387992)
 * [Description](#description)
 
@@ -210,11 +211,17 @@ processTimeMs | double | `Required🔴` เวลาที่ใช้ในก�
 }
 ```
 
-## Get Analytic by systemKey
+## Get Analytic by systemKey (Hour)
   * path: {domain}/evlog/v1/system/{systempKey}/analytic?day={day}&date={date}
     * systempKey: String
     * day: int default 7 day before (optional)
     * date: date default date now (yyyy-mm-dd) (optional)
+  * method: get
+## Get Analytic by systemKey (Minutes)
+  * path: {domain}/evlog/v1/system/{systempKey}/analyticmin?min={min}&date={date}
+    * systempKey: String
+    * min: int default 30 minutes before (optional)
+    * date: date default date now (yyyy-mm-dd hh:mm) (optional)
   * method: get
 ```json
 {
