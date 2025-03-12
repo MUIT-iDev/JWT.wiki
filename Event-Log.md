@@ -143,10 +143,18 @@ processTimeMs | double | `Required🔴` เวลาที่ใช้ในก�
   * method: get
 
 ## Get Event Log by systemKey
-  * path: {domain}/evlog/v1/system/{systempKey}?ay={day}&date={date}&perpage={perpage}&page={page}
+  * path: {domain}/evlog/v1/system/{systempKey}?day={day}&date={date}&perpage={perpage}&page={page}
     * systempKey: String
     * day: int default 7 day before (optional)
     * date: date default date now (yyyy-mm-dd) (optional)
+    * perpage: int default 1000 (optional)
+    * page: int default 1 (optional)
+  * method: get
+## Get Event Log by systemKey in date time
+  * path: {domain}/evlog/v1/system/{systempKey}/min?min={min}&date={date}&perpage={perpage}&page={page}
+    * systempKey: String
+    * min: int default 60 min before (max: 720 min) (optional)
+    * date: date default date time now (yyyy-mm-dd hh:mm) (optional)
     * perpage: int default 1000 (optional)
     * page: int default 1 (optional)
   * method: get
