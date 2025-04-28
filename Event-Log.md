@@ -196,49 +196,6 @@ processTimeMs | double | `Required🔴` เวลาที่ใช้ในก�
 }
 ```
 
-## Get Analytic by systemKey (Hour)
-  * path: {domain}/evlog/v1/system/{systempKey}/analytic?day={day}&date={date}
-    * systempKey: String
-    * day: int default 7 day before (optional)
-    * date: date default date now (yyyy-mm-dd) (optional)
-  * method: get
-```json
-{
-  "content": [
-    {
-      "date": "2025-02-26T22:00:00",
-      "level": "INFO",
-      "mode": "PRD",
-      "serviceName": "JWT",
-      "responseStatusCode": 200,
-      "TransactionAll": 100,
-      "TimeMsTotal": 6416,
-      "TimeMsMin": 5,
-      "TimeMsMax": 211,
-      "TimeMsAvg": 64.16
-    },
-    {
-      "date": "2025-02-26T21:00:00",
-      "level": "INFO",
-      "mode": "PRD",
-      "serviceName": "JWT",
-      "responseStatusCode": 200,
-      "TransactionAll": 242,
-      "TimeMsTotal": 16865,
-      "TimeMsMin": 4,
-      "TimeMsMax": 373,
-      "TimeMsAvg": 69.69
-    }
-  ],
-}
-```
-
-## Get Analytic by systemKey (Minutes)
-  * path: {domain}/evlog/v1/system/{systempKey}/analyticmin?min={min}&date={date}
-    * systempKey: String
-    * min: int default 30 minutes before (optional)
-    * date: date default date now (yyyy-mm-dd hh:mm) (optional)
-  * method: get
 ## Get Event Log by CorrelationId
   * path: {domain}/evlog/v1/correlationId/{systempKey}/{correlationId}
     * systempKey: String
@@ -299,12 +256,6 @@ processTimeMs | double | `Required🔴` เวลาที่ใช้ในก�
     * day: int default 7 day before (optional)
     * date: date default date now (yyyy-mm-dd) (optional)
   * method: get
-## Get Analytic by systemKey (Minutes)
-  * path: {domain}/evlog/v1/system/{systempKey}/analyticmin?min={min}&date={date}
-    * systempKey: String
-    * min: int default 30 minutes before (optional)
-    * date: date default date now (yyyy-mm-dd hh:mm) (optional)
-  * method: get
 ```json
 {
   "content": [
@@ -335,6 +286,13 @@ processTimeMs | double | `Required🔴` เวลาที่ใช้ในก�
   ],
 }
 ```
+
+## Get Analytic by systemKey (Minutes)
+  * path: {domain}/evlog/v1/system/{systempKey}/analyticmin?min={min}&date={date}
+    * systempKey: String
+    * min: int default 30 minutes before (optional)
+    * date: date default date now (yyyy-mm-dd hh:mm) (optional)
+  * method: get
 
 # Description
 
