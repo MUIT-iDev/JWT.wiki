@@ -135,29 +135,6 @@ processTimeMs | double | `Required🔴` เวลาที่ใช้ในก�
     * systempKey: String
     * processId: UUID
   * method: get
-
-## Get Event Log by CorrelationId
-  * path: {domain}/evlog/v1/correlationId/{systempKey}/{correlationId}
-    * systempKey: String
-    * correlationId: UUID
-  * method: get
-
-## Get Event Log by systemKey
-  * path: {domain}/evlog/v1/system/{systempKey}?day={day}&date={date}&perpage={perpage}&page={page}
-    * systempKey: String
-    * day: int default 7 day before (optional)
-    * date: date default date now (yyyy-mm-dd) (optional)
-    * perpage: int default 1000 (optional)
-    * page: int default 1 (optional)
-  * method: get
-## Get Event Log by systemKey in date time
-  * path: {domain}/evlog/v1/system/{systempKey}/min?min={min}&date={date}&perpage={perpage}&page={page}
-    * systempKey: String
-    * min: int default 60 min before (max: 720 min) (optional)
-    * date: date default date time now (yyyy-mm-dd hh:mm) (optional)
-    * perpage: int default 1000 (optional)
-    * page: int default 1 (optional)
-  * method: get
 ```json
 {
   "__message": "content same Get Event Log by ProcessId, CorrelationId and systemKey",
@@ -219,6 +196,103 @@ processTimeMs | double | `Required🔴` เวลาที่ใช้ในก�
 }
 ```
 
+## Get Analytic by systemKey (Hour)
+  * path: {domain}/evlog/v1/system/{systempKey}/analytic?day={day}&date={date}
+    * systempKey: String
+    * day: int default 7 day before (optional)
+    * date: date default date now (yyyy-mm-dd) (optional)
+  * method: get
+```json
+{
+  "content": [
+    {
+      "date": "2025-02-26T22:00:00",
+      "level": "INFO",
+      "mode": "PRD",
+      "serviceName": "JWT",
+      "responseStatusCode": 200,
+      "TransactionAll": 100,
+      "TimeMsTotal": 6416,
+      "TimeMsMin": 5,
+      "TimeMsMax": 211,
+      "TimeMsAvg": 64.16
+    },
+    {
+      "date": "2025-02-26T21:00:00",
+      "level": "INFO",
+      "mode": "PRD",
+      "serviceName": "JWT",
+      "responseStatusCode": 200,
+      "TransactionAll": 242,
+      "TimeMsTotal": 16865,
+      "TimeMsMin": 4,
+      "TimeMsMax": 373,
+      "TimeMsAvg": 69.69
+    }
+  ],
+}
+```
+
+## Get Analytic by systemKey (Minutes)
+  * path: {domain}/evlog/v1/system/{systempKey}/analyticmin?min={min}&date={date}
+    * systempKey: String
+    * min: int default 30 minutes before (optional)
+    * date: date default date now (yyyy-mm-dd hh:mm) (optional)
+  * method: get
+## Get Event Log by CorrelationId
+  * path: {domain}/evlog/v1/correlationId/{systempKey}/{correlationId}
+    * systempKey: String
+    * correlationId: UUID
+  * method: get
+```json
+{
+  "__message": "content same Get Event Log by ProcessId, CorrelationId and systemKey",
+  "content": [
+    {
+      "level": "INFO",
+      "type": "API_CALL",
+      "mode": "PRD",
+      "method": "GET",
+      "id": "4587096f-0472-490a-ba79-2946fcxxyyzz",
+      "createDate": "2025-02-27T17:37:14.043",
+      "correlation": "e72b0135-a0d2-480d-bbd3-4d268cxxyyzz",
+      "traceId": "e72b0135-a0d2-480d-bbd3-4d268cxxyyzz",
+      "domain": "jwt.mahidol.ac.th",
+      "host": "JWT: ::1,10.41.118.11",
+      "version": "202502261634-2025.3.1",
+      "serviceName": "JWT",
+      "path": "/v1/xxyyzz",
+      "requestIdentity": "0e888a1c34ccb2e3dec3e2967aa69735754c82865e226be2ab0f0bce7fxxyyzz",
+      "requestIp": "10.41.xx.xx",
+      "requestAuthen": true,
+      "requestUser": "flextime",
+      "responseStatus": true,
+      "responseStatusCode": 200,
+      "responseMessage": "v1 xxyyzz success",
+      "processStart": "2025-02-27T17:37:13.967",
+      "processSuccess": "2025-02-27T17:37:14.013",
+      "processTimeMs": 48
+    }
+  ]
+}
+```
+
+## Get Event Log by systemKey
+  * path: {domain}/evlog/v1/system/{systempKey}?day={day}&date={date}&perpage={perpage}&page={page}
+    * systempKey: String
+    * day: int default 7 day before (optional)
+    * date: date default date now (yyyy-mm-dd) (optional)
+    * perpage: int default 1000 (optional)
+    * page: int default 1 (optional)
+  * method: get
+## Get Event Log by systemKey in date time
+  * path: {domain}/evlog/v1/system/{systempKey}/min?min={min}&date={date}&perpage={perpage}&page={page}
+    * systempKey: String
+    * min: int default 60 min before (max: 720 min) (optional)
+    * date: date default date time now (yyyy-mm-dd hh:mm) (optional)
+    * perpage: int default 1000 (optional)
+    * page: int default 1 (optional)
+  * method: get
 ## Get Analytic by systemKey (Hour)
   * path: {domain}/evlog/v1/system/{systempKey}/analytic?day={day}&date={date}
     * systempKey: String
