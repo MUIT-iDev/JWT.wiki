@@ -24,7 +24,7 @@
     *   Port
         *   443
     *   Exp.
-        *   https://domain.name
+        *   `https://domain.name`
 
 [(top)](#how-to-use-jwt)
 
