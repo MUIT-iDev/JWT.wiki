@@ -183,6 +183,7 @@
             *   No Package.
         *   **Example**
             *   Path
+                *   **{server}/v1/access/{APIKey}**
                 *   **{server}/v1/access/{APIKey}?correlationId={UUID}**
     *   ##### **Flow Authen**
 
@@ -207,6 +208,7 @@
                 *   System key
         *   **Example**
             *   Path
+                *   **{server}/v1/publickey?package={package}**
                 *   **{server}/v1/publickey?package={package}&correlationId={UUID}**
     *   ##### **Flow Verify Signature**
 
