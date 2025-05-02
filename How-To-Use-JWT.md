@@ -208,6 +208,7 @@
                 *   System key
         *   **Example**
             *   Path
+                *   **{server}/v1/publickey** (package with header)
                 *   **{server}/v1/publickey?package={package}**
                 *   **{server}/v1/publickey?package={package}&correlationId={UUID}**
     *   ##### **Flow Verify Signature**
