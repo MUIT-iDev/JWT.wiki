@@ -145,7 +145,7 @@
                         * [View data package](https://docs.google.com/document/d/1rlUoUKZQekDwcCGzYeva0WnQp4QV3b_BMCjn1vbBh-4/edit?usp=sharing)
             *   **Example.**
                 *   Path
-                    *   **{server}/v1/regisToken/{apiKey}?token={package}&correlationId={UUID}**
+                    *   **{domain}/v1/regisToken/{apiKey}?token={package}&correlationId={UUID}**
 
     *   ##### **Method /v1/access/**
         *   Get token access, with used token refresh from authen. And get token access for access API.
@@ -161,9 +161,9 @@
             *   Function generate package
                 *   **package = base64({tokenRefresh}.{systemkey})**
             *   Path
-                *   **{server}/v1/access** (package with header)
-                *   **{server}/v1/access?correlationId={UUID}**
-                *   **{server}/v1/access?package={package}&correlationId={UUID}**
+                *   **{domain}/v1/access** (package with header)
+                *   **{domain}/v1/access?correlationId={UUID}**
+                *   **{domain}/v1/access?package={package}&correlationId={UUID}**
     *   ##### **Flow Authen**
 
 ![](https://drive.google.com/uc?id=1_QSXveJ--xsC9gC7H3srat7ByiFA3ysk)
@@ -183,8 +183,8 @@
             *   No Package.
         *   **Example**
             *   Path
-                *   **{server}/v1/access/{APIKey}**
-                *   **{server}/v1/access/{APIKey}?correlationId={UUID}**
+                *   **{domain}/v1/access/{APIKey}**
+                *   **{domain}/v1/access/{APIKey}?correlationId={UUID}**
     *   ##### **Flow Authen**
 
 ![](https://drive.google.com/uc?id=1_Q3e4rkIZojYWO650RsuSg88IArobn83)
@@ -208,9 +208,9 @@
                 *   System key
         *   **Example**
             *   Path
-                *   **{server}/v1/publickey** (package with header)
-                *   **{server}/v1/publickey?package={package}**
-                *   **{server}/v1/publickey?package={package}&correlationId={UUID}**
+                *   **{domain}/v1/publickey** (package with header)
+                *   **{domain}/v1/publickey?package={package}**
+                *   **{domain}/v1/publickey?package={package}&correlationId={UUID}**
     *   ##### **Flow Verify Signature**
 
 ![](https://drive.google.com/uc?id=1_Pwxwk23X6gRsBYhRthPHx5S52KfDvLU)
