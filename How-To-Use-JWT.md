@@ -161,6 +161,8 @@
             *   Function generate package
                 *   **package = base64({tokenRefresh}.{systemkey})**
             *   Path
+                *   **{server}/v1/access**
+                *   **{server}/v1/access?correlationId={UUID}**
                 *   **{server}/v1/access?package={package}&correlationId={UUID}**
     *   ##### **Flow Authen**
 
