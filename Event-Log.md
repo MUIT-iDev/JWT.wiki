@@ -5,7 +5,7 @@
 * url route: `/{correlationId}`
 * url query: `?correlationId={correlationId}`
 * url tag: `#correlationId={correlationId}`
-* header: `{correlationId:{correlationId}}`
+* headers: `{correlationId:{correlationId}}`
 * body: `{correlationId:{correlationId}}`
 
 ## Topic
@@ -56,7 +56,7 @@
   "requestAuthen": false,
   "requestUser": "john.doe",
   "requestContext": {
-    "header": {
+    "headers": {
       "User-Agent": "Mozilla/5.0",
       "Authorization": "Bearer abcdef123456"
     },
@@ -126,7 +126,7 @@ processSuccess | string (ISO 8601) (nullable) | เวลาที่กระ�
 processTimeMs | double | `Required🔴` เวลาที่ใช้ในการประมวลผล (ms) | 333.0, 1500.5
 
 #### โครงสร้าง `requestContext` 📌📌📌
-* `header`: Header ของคำขอ HTTP เช่น `"User-Agent"`, `"Authorization"`
+* `headers`: Headers ของคำขอ HTTP เช่น `"User-Agent"`, `"Authorization"`
 * `query`: พารามิเตอร์ที่ส่งมากับ URL เช่น `?ref=google`
 * `body`: ข้อมูลที่ถูกส่งมาใน `POST`, `PUT` หรือ `PATCH`
 
@@ -145,7 +145,7 @@ processTimeMs | double | `Required🔴` เวลาที่ใช้ในก�
       "mode": "PRD",
       "method": "GET",
       "requestContext": {
-        "header": [
+        "headers": [
           {
             "Key": "Accept",
             "Value": [
