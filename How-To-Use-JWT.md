@@ -213,6 +213,6 @@
                 *   **{domain}/v1/publickey?package={package}&correlationId={UUID}**
     *   ##### **Flow Verify Signature**
 
-[![alt text](https://drive.google.com/uc?id=1_Pwxwk23X6gRsBYhRthPHx5S52KfDvLU)](https://drive.google.com/uc?id=1_Pwxwk23X6gRsBYhRthPHx5S52KfDvLU)
+[![alt text](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiM4M_AtAdcBH_jSphu2Lg3Z-ZxEMT6taWrkIuTkf93C7JUa8vAQoVMOKGBCI9zeNVu7KSgkzVLN9-FYrOCew4xll3x30jLca2PnCcbcNrc8yH-VQo1HZSMm-adCdKBBqlweOtGBiQZKGZ0ZsHOmJEZYvitGQW27gQ1ZKzJG_FlB3LvywztdjsfPTxaPpIh/s320/g291.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiM4M_AtAdcBH_jSphu2Lg3Z-ZxEMT6taWrkIuTkf93C7JUa8vAQoVMOKGBCI9zeNVu7KSgkzVLN9-FYrOCew4xll3x30jLca2PnCcbcNrc8yH-VQo1HZSMm-adCdKBBqlweOtGBiQZKGZ0ZsHOmJEZYvitGQW27gQ1ZKzJG_FlB3LvywztdjsfPTxaPpIh/s320/g291.png)
 
 [(top)](#how-to-use-jwt)
