@@ -213,6 +213,6 @@
                 *   **{domain}/v1/publickey?package={package}&correlationId={UUID}**
     *   ##### **Flow Verify Signature**
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDqjVlAeIw3B1NDNJvahZUWrUhTX87KDY-0umeWSIuTIpS0a-IhkNa5rgTTc2v52I_6_cgbxBtD-XspWab-S7U0yZ4oh584-e2O4gBljcsrJnmpgbLKeiBzCFkgOVTebEnY32oLDhgtul5clbompqX5OgNZSoDwYqYVro72JT52glH6whKt0AGxG9Y6R_3/s320/Flow_Authen_3.png)
+![alt text](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDqjVlAeIw3B1NDNJvahZUWrUhTX87KDY-0umeWSIuTIpS0a-IhkNa5rgTTc2v52I_6_cgbxBtD-XspWab-S7U0yZ4oh584-e2O4gBljcsrJnmpgbLKeiBzCFkgOVTebEnY32oLDhgtul5clbompqX5OgNZSoDwYqYVro72JT52glH6whKt0AGxG9Y6R_3/s320/Flow_Authen_3.png)
 
 [(top)](#how-to-use-jwt)
