@@ -166,7 +166,7 @@
                 *   **{domain}/v1/access?package={package}&correlationId={UUID}**
     *   ##### **Flow Authen**
 
-![](https://drive.google.com/uc?id=1_QSXveJ--xsC9gC7H3srat7ByiFA3ysk)
+[<img src="https://drive.google.com/uc?id=1mJO0gcaQRAiyKVhx5WiFHSfx6wkqK0qk" width="600">](https://drive.google.com/uc?id=1mJO0gcaQRAiyKVhx5WiFHSfx6wkqK0qk)
 
 [(top)](#how-to-use-jwt)
 
@@ -187,7 +187,7 @@
                 *   **{domain}/v1/access/{APIKey}?correlationId={UUID}**
     *   ##### **Flow Authen**
 
-![](https://drive.google.com/uc?id=1_Q3e4rkIZojYWO650RsuSg88IArobn83)
+[<img src="https://drive.google.com/uc?id=1Pglj3KNwfhzEgVtXhXo06GQGXPU9agzl" width="600">](https://drive.google.com/uc?id=1Pglj3KNwfhzEgVtXhXo06GQGXPU9agzl)
 
 [(top)](#how-to-use-jwt)
 
