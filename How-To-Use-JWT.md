@@ -213,6 +213,6 @@
                 *   **{domain}/v1/publickey?package={package}&correlationId={UUID}**
     *   ##### **Flow Verify Signature**
 
-[<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5Ij6Lzeb9sVq5L_qeVB8pfwROA-SZXkXfeeJoVnL_Z-G-LVpIq63up0ELnrfIiTDZMyxpi01A17nrmV6uWZiGHr44WdT3e6IN9OstE5yJrvkwkaFWHE2FR0cJWMoioCwxJTTAfrBHt7iWb0y3j6K-19eSMCQ0wW39v1hsB8p6j-V1_dn37iXBh8ka2hmN/s320/Flow_Authen_31200.png" width="1200">](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5Ij6Lzeb9sVq5L_qeVB8pfwROA-SZXkXfeeJoVnL_Z-G-LVpIq63up0ELnrfIiTDZMyxpi01A17nrmV6uWZiGHr44WdT3e6IN9OstE5yJrvkwkaFWHE2FR0cJWMoioCwxJTTAfrBHt7iWb0y3j6K-19eSMCQ0wW39v1hsB8p6j-V1_dn37iXBh8ka2hmN/s320/Flow_Authen_31200.png)
+[![alt text](https://drive.google.com/uc?id=1_Pwxwk23X6gRsBYhRthPHx5S52KfDvLU)](https://drive.google.com/uc?id=1_Pwxwk23X6gRsBYhRthPHx5S52KfDvLU)
 
 [(top)](#how-to-use-jwt)
