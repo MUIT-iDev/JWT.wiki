@@ -213,6 +213,6 @@
                 *   **{domain}/v1/publickey?package={package}&correlationId={UUID}**
     *   ##### **Flow Verify Signature**
 
-[![alt text](https://drive.google.com/uc?id=1yYfGkV3T6PaZVyd-gbiZeGigO8V4U-nL)](https://drive.google.com/uc?id=1yYfGkV3T6PaZVyd-gbiZeGigO8V4U-nL)
+[![alt text](https://drive.google.com/uc?id=1_Pwxwk23X6gRsBYhRthPHx5S52KfDvLU)](https://drive.google.com/uc?id=1_Pwxwk23X6gRsBYhRthPHx5S52KfDvLU)
 
 [(top)](#how-to-use-jwt)
