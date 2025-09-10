@@ -213,6 +213,6 @@
                 *   **{domain}/v1/publickey?package={package}&correlationId={UUID}**
     *   ##### **Flow Verify Signature**
 
-[![alt text](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhds26D-K3bXEf1i05H_V5X89Bc2RQg0a_kEUsmAuGV9-imHkp21hFWraAyo1NigCi2Q2HFuVdrs54csUxlZh_YOj70fqrgi9Szz7TLmDi-GL5GqpltcTaE0moxbUyiJn1BwZKOTimLWqAUYDxwZ6elZ5sKWOOvbbkiBB_ywya9ShSPo4EBwqVGdxByGNrZ/s320/Group%203.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhds26D-K3bXEf1i05H_V5X89Bc2RQg0a_kEUsmAuGV9-imHkp21hFWraAyo1NigCi2Q2HFuVdrs54csUxlZh_YOj70fqrgi9Szz7TLmDi-GL5GqpltcTaE0moxbUyiJn1BwZKOTimLWqAUYDxwZ6elZ5sKWOOvbbkiBB_ywya9ShSPo4EBwqVGdxByGNrZ/s320/Group%203.png)
+[<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhds26D-K3bXEf1i05H_V5X89Bc2RQg0a_kEUsmAuGV9-imHkp21hFWraAyo1NigCi2Q2HFuVdrs54csUxlZh_YOj70fqrgi9Szz7TLmDi-GL5GqpltcTaE0moxbUyiJn1BwZKOTimLWqAUYDxwZ6elZ5sKWOOvbbkiBB_ywya9ShSPo4EBwqVGdxByGNrZ/s320/Group%203.png" width="1200">](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhds26D-K3bXEf1i05H_V5X89Bc2RQg0a_kEUsmAuGV9-imHkp21hFWraAyo1NigCi2Q2HFuVdrs54csUxlZh_YOj70fqrgi9Szz7TLmDi-GL5GqpltcTaE0moxbUyiJn1BwZKOTimLWqAUYDxwZ6elZ5sKWOOvbbkiBB_ywya9ShSPo4EBwqVGdxByGNrZ/s320/Group%203.png)
 
 [(top)](#how-to-use-jwt)
