@@ -6,7 +6,7 @@
     *   [Category Client Authen](#category-client-authen)
         *   [Method Authen](#method-authen)
             *   [/adfs/v1/authen/](#adfsv1authen)
-            *   [/v1/regisToken/](#v1registokenapikey)
+            *   [/v1/regToken/](#v1regtokenapikey)
         *   [Method /v1/access/](#method-v1access)
         *   [Flow Authen](#flow-authen)
     *   [Category System Authen](#category-system-authen)
@@ -133,7 +133,7 @@
                     *   `http://domain.exp/token/{0}/{1}/{2}`
                     *   `http://your.domain/?token={0}&correlationId={1}&option={2}`
 
-        *   ##### **/v1/regisToken/{apiKey}**
+        *   ##### **/v1/regToken/{apiKey}**
             *   Get token refresh.
                 *   Generate token refresh, with custom data.
                 *   Token refresh has expired in 12 hour.
@@ -145,7 +145,7 @@
                         * [View data package](https://docs.google.com/document/d/1rlUoUKZQekDwcCGzYeva0WnQp4QV3b_BMCjn1vbBh-4/edit?usp=sharing)
             *   **Example.**
                 *   Path
-                    *   **{domain}/v1/regisToken/{apiKey}?token={package}&correlationId={UUID}**
+                    *   **{domain}/v1/regToken/{apiKey}?token={package}&correlationId={UUID}**
 
     *   ##### **Method /v1/access/**
         *   Get token access, with used token refresh from authen. And get token access for access API.
