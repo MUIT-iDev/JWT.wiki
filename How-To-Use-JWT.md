@@ -59,7 +59,7 @@
    </td>
    <td colspan="2" >-
    </td>
-   <td>systemKey
+   <td>GuiAuthKey
    </td>
   </tr>
   <tr>
@@ -85,7 +85,7 @@
    </td>
    <td colspan="2" >-
    </td>
-   <td>APIKey
+   <td>SystemAuthKey
    </td>
   </tr>
   <tr>
@@ -95,7 +95,7 @@
    </td>
    <td colspan="2" >package
    </td>
-   <td>tokenAccess.systemKey
+   <td>tokenAccess.ApiVerifyKey 
    </td>
   </tr>
 </table>
