@@ -67,7 +67,7 @@
    </td>
    <td colspan="2" >package
    </td>
-   <td>tokenRefresh<strong>.</strong>systemKey
+   <td>tokenRefresh<strong>.</strong>GuiAuthKey
    </td>
   </tr>
   <tr>
