@@ -73,7 +73,7 @@
   <tr>
    <td rowspan="2"><strong>System Authen</strong>
    </td>
-   <td>/v1/regisToken/
+   <td>/v1/regToken/
    </td>
    <td colspan="2" >-
    </td>
