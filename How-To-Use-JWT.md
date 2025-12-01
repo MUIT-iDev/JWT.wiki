@@ -110,7 +110,7 @@
     *   ##### **Method Authen**
         *   ##### **/adfs/v1/authen/**
             *   Authen and get token refresh.
-                *   Token refresh has expired in 12 hour.
+                *   Token refresh has expired in 4 hour.
                 *   Token refresh send to you system, with redirect on method GET.
             *   **Package**
                 *   **systemkey**
