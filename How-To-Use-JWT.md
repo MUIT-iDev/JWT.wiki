@@ -145,7 +145,7 @@
                 *   System Key.
         *   **Example**
             *   Function generate package
-                *   **package = base64({tokenRefresh}.{systemkey})**
+                *   **package = base64({tokenRefresh}.{GuiAuthKey})**
             *   Path
                 *   **{domain}/v1/access** (package with header)
                 *   **{domain}/v1/access?correlationId={UUID}**
