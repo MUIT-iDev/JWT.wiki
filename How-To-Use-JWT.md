@@ -1,7 +1,5 @@
 ### **How To Use JWT**
 
-<img width="640" height="640" alt="jwt_consulting_flow" src="https://github.com/user-attachments/assets/bdd8e1a5-2096-4d14-8812-c04013420225" />
-
 *   **Topics**
     *   [Server REST Detail](#server-rest-detail)
     *   [Over all REST Method detail](#over-all-rest-method-detail)
