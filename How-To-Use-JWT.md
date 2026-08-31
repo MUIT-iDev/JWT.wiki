@@ -3,6 +3,7 @@
 *   **Topics**
     *   [Server REST Detail](#server-rest-detail)
     *   [Over all REST Method detail](#over-all-rest-method-detail)
+    *   [Token Payload Specifications (Claims)](#token-payload-specifications-claims)
     *   [Category Client Authen](#category-client-authen)
         *   [Method Authen](#method-authen)
             *   [/adfs/v1/authen/](#adfsv1authen)
@@ -103,6 +104,45 @@
 
 ---
 
+*   ##### **Token Payload Specifications (Claims)**
+    *   JSON data structure inside the Token after decoding.
+    *   **Token Refresh Payload (`AuthenPayloadRefresh`)**
+        *   Used for requesting a new Token Access without re-authenticating (Expires in 4 hours).
+```json
+{
+  "ProcessId": "uuid-string",      // Unique Identifier (Nonce) for the authentication process
+  "Type": "refresh",               // Token type
+  "Exp": 17250000000000000,        // Expiration time in DateTime.Ticks format
+  "Id": "uuid-string",             // Token Id
+  "Staff": true,                   // true = Staff, false = Non-staff / Student / Others
+  "SystemKey": "your-system-key",  // System Key of the requesting system
+  "Service": "ADFS"                // Authentication Service type (e.g., ADFS, SSO, ThaID)
+}
+```
+    *   **Token Access Payload (`AuthenPayloadAccess`)**
+        *   Used as a Token Access attached to the API Request header (Expires in 3 minutes).
+```json
+{
+  "ProcessId": "uuid-string",
+  "Type": "access",
+  "Exp": 17250000000000000,
+  "Id": "uuid-string",
+  "Staff": true,                   // true = Staff, false = Non-staff / Student / Others
+  "SystemKey": "your-system-key",
+  "Service": "UAS",                
+  "AccessType": "system",          // Access type (e.g., "system" or "client")
+  "NameEn": "John Doe",            // User's English name
+  "NameTh": "จอห์น โด",             // User's Thai name
+  "Email": ["john.doe@mahidol.edu"], // Array of user's emails
+  "UID": "1234567",                // User ID (e.g., Student ID or Staff ID)
+  "SystemKeyRefresh": "your-system-key" 
+}
+```
+*(Note: If the Service is `ADFS:ThaID`, additional claims like `FirstTh`, `MidTh`, `LastTh`, `FirstEn`, `MidEn`, `LastEn` are included).*
+
+[(top)](#how-to-use-jwt)
+
+---
 
 *   ##### **Category Client Authen**
     *   Client use for generate token key.
