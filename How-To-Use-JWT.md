@@ -157,9 +157,9 @@
                     *   System Key.
             *   **Example.**
                 *   Path
-                    *   **{domain}<span style="text-decoration:underline;">/adfs/v1/authen/{systemkey}</span>**
-                    *   **{domain}<span style="text-decoration:underline;">/adfs/v1/authen/{systemkey}?correlationId={UUID}</span>**
-                    *   **{domain}<span style="text-decoration:underline;">/adfs/v1/authen/{systemkey}?correlationId={UUID}&option={optional}</span>**
+                    *   **{domain}<span style="text-decoration:underline;">/adfs/v1/authen/{GuiAuthKey}</span>**
+                    *   **{domain}<span style="text-decoration:underline;">/adfs/v1/authen/{GuiAuthKey}?correlationId={UUID}</span>**
+                    *   **{domain}<span style="text-decoration:underline;">/adfs/v1/authen/{GuiAuthKey}?correlationId={UUID}&option={optional}</span>**
                 *   Receive
                     *   you can custom path for receive token refresh and or option.
                     *   {0} is Token refresh.
