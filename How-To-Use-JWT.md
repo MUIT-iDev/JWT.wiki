@@ -7,7 +7,7 @@
     *   [Token Payload Specifications (Claims)](#token-payload-specifications-claims)
     *   [Category Client Authen](#category-client-authen)
         *   [Method Authen](#method-authen)
-            *   [/adfs/v1/authen/](#adfsv1authen)
+            *   [/saml/v1/authen/](#samlv1authen)
         *   [Method Access (v1 & v2)](#method-v1access--v2access)
         *   [Flow Authen](#flow-authen)
     *   [Category System Authen](#category-system-authen)
@@ -63,7 +63,7 @@
   <tr>
    <td rowspan="3"><strong>Client Authen</strong></td>
    <td>v1</td>
-   <td>/adfs/v1/authen/</td>
+   <td>/saml/v1/authen/</td>
    <td colspan="2">-</td>
    <td>GuiAuthKey</td>
   </tr>
@@ -173,7 +173,7 @@
     *   Client authentication to obtain tokens.
 
     *   ##### **Method Authen**
-        *   ##### **/adfs/v1/authen/**
+        *   ##### **/saml/v1/authen/**
             *   Authenticate and receive a refresh token.
                 *   Token refresh expires in 4 hours.
                 *   Token refresh is returned to your system via HTTP GET redirection.
@@ -182,9 +182,10 @@
                     *   System Key.
             *   **Example.**
                 *   Path
-                    *   **{domain}<span style="text-decoration:underline;">/adfs/v1/authen/{GuiAuthKey}</span>**
-                    *   **{domain}<span style="text-decoration:underline;">/adfs/v1/authen/{GuiAuthKey}?correlationId={UUID}</span>**
-                    *   **{domain}<span style="text-decoration:underline;">/adfs/v1/authen/{GuiAuthKey}?correlationId={UUID}&option={optional}</span>**
+                    *   **{domain}<span style="text-decoration:underline;">/saml/v1/authen/{GuiAuthKey}</span>**
+                    *   **{domain}<span style="text-decoration:underline;">/saml/v1/authen/{GuiAuthKey}?correlationId={UUID}</span>**
+                    *   **{domain}<span style="text-decoration:underline;">/saml/v1/authen/{GuiAuthKey}?correlationId={UUID}&option={optional}</span>**
+                *   *(Note: Legacy requests to `/adfs/v1/authen/` will be automatically 302-redirected to `/saml/v1/authen/` for seamless backward compatibility).*
                 *   Receive
                     *   You can customize the destination path to receive token refresh and/or optional parameters:
                     *   `{0}` is Token refresh.
