@@ -39,6 +39,23 @@
 | **v1** (Legacy) | **RS512** (RSA-SHA512) | RSA 8192-bit | `/v1/publickey`<br>`/v1/publickeypem` | `/v1/access` | Token signature ~1KB; backward compatible with all legacy applications |
 | **v2** (Modern) | **ES512** (ECDSA) | ECDSA NIST P-521 curve | `/v2/publickey`<br>`/v2/publickeypem` | `/v2/access` | Compact token signature, ~10-20x faster gen/verify, optimal for high-throughput & mobile apps |
 
+#### **Why ECDSA ES512 (NIST P-521) is Shorter Yet Superior to RSA**
+A common observation when comparing public keys is that ECDSA keys appear dramatically shorter than RSA keys. However, in modern cryptography, **key length does not directly correlate with security strength across different mathematical families**:
+
+1. **Security Strength Equivalence (NIST Guidelines)**:
+   - **ECDSA P-521 (521 bits)** provides a symmetric security strength of **~256 bits of entropy**.
+   - To achieve the equivalent 256-bit security level using RSA, an astronomical **15,360-bit key** would be required.
+   - Traditional RSA-2048 only delivers ~112 bits of security, and RSA-4096 delivers ~128 bits. P-521 far surpasses both while maintaining a compact physical footprint.
+
+2. **Underlying Mathematics**:
+   - **RSA** relies on the integer factorization problem ($N = p \times q$). Sub-exponential factorization methods (like the General Number Field Sieve / GNFS) require RSA keys to be exceptionally long (2048 to 8192+ bits) to defend against factoring attacks.
+   - **ECDSA (P-521)** relies on the Elliptic Curve Discrete Logarithm Problem (ECDLP). No sub-exponential algorithm exists to solve ECDLP; breaking it requires exponential time ($\mathcal{O}(\sqrt{n})$ using Pollard's rho algorithm). Consequently, every single bit of the curve delivers raw cryptographic strength.
+
+3. **Performance & Network Efficiency**:
+   - **Compact Header Footprint**: ES512 signatures are only 132 bytes (raw $r, s$ points), whereas RS512 / RSA-8192 signatures weigh over 1,024 bytes (1 KB). This drastically reduces bandwidth consumption across microservices and HTTP Authorization headers.
+   - **10x–20x Higher Verification Throughput**: ECC mathematical operations require far fewer CPU cycles than multi-thousand-bit modular exponentiation in RSA, freeing CPU overhead on downstream API Gateways and Resource Servers.
+   - **CNSA Compliance**: NIST P-521 is approved under the NSA Commercial National Security Algorithm (CNSA) Suite for protecting top-secret classification data.
+
 > [!NOTE]
 > - Both `/v1/access` and `/v2/access` endpoints feature **Graceful Fallback**: clients may exchange either modern **ES512** refresh tokens or legacy **RS512** refresh tokens seamlessly without disruption.
 
