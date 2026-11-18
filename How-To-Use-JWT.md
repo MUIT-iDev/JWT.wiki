@@ -36,11 +36,11 @@
 
 | Version | Signature Algorithm | Key Spec / Curve | Public Key Endpoints | Access Endpoint | Performance & Use Case |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **v1** (Legacy) | **RS512** (RSA-SHA512) | RSA 8192-bit | `/v1/publickey`<br>`/v1/publickeypem` | `/v1/access` | Token signature ~1KB, เข้ากันได้กับระบบเดิมทุกระบบ |
-| **v2** (Modern) | **ES512** (ECDSA) | ECDSA NIST P-521 curve | `/v2/publickey`<br>`/v2/publickeypem` | `/v2/access` | Token signature กะทัดรัด, Gen/Verify ไวกว่า ~10-20 เท่า, รองรับ High-throughput & Mobile |
+| **v1** (Legacy) | **RS512** (RSA-SHA512) | RSA 8192-bit | `/v1/publickey`<br>`/v1/publickeypem` | `/v1/access` | Token signature ~1KB; backward compatible with all legacy applications |
+| **v2** (Modern) | **ES512** (ECDSA) | ECDSA NIST P-521 curve | `/v2/publickey`<br>`/v2/publickeypem` | `/v2/access` | Compact token signature, ~10-20x faster gen/verify, optimal for high-throughput & mobile apps |
 
 > [!NOTE]
-> - Endpoint `/v1/access` และ `/v2/access` รองรับ **Graceful Fallback**: สามารถส่ง Refresh Token ทั้งแบบใหม่ (ES512) หรือแบบเดิม (RS512) เพื่อแลก Access Token ได้อย่างไร้รอยต่อ
+> - Both `/v1/access` and `/v2/access` endpoints feature **Graceful Fallback**: clients may exchange either modern **ES512** refresh tokens or legacy **RS512** refresh tokens seamlessly without disruption.
 
 [(top)](#how-to-use-jwt)
 
@@ -170,13 +170,13 @@
 ---
 
 *   ##### **Category Client Authen**
-    *   Client use for generate token key.
+    *   Client authentication to obtain tokens.
 
     *   ##### **Method Authen**
         *   ##### **/adfs/v1/authen/**
-            *   Authen and get token refresh.
-                *   Token refresh has expired in 4 hour.
-                *   Token refresh send to you system, with redirect on method GET.
+            *   Authenticate and receive a refresh token.
+                *   Token refresh expires in 4 hours.
+                *   Token refresh is returned to your system via HTTP GET redirection.
             *   **Package**
                 *   **systemkey**
                     *   System Key.
@@ -186,10 +186,10 @@
                     *   **{domain}<span style="text-decoration:underline;">/adfs/v1/authen/{GuiAuthKey}?correlationId={UUID}</span>**
                     *   **{domain}<span style="text-decoration:underline;">/adfs/v1/authen/{GuiAuthKey}?correlationId={UUID}&option={optional}</span>**
                 *   Receive
-                    *   you can custom path for receive token refresh and or option.
-                    *   {0} is Token refresh.
-                    *   {1} is correlationId.
-                    *   {2} is option (optional: string empty).
+                    *   You can customize the destination path to receive token refresh and/or optional parameters:
+                    *   `{0}` is Token refresh.
+                    *   `{1}` is correlationId.
+                    *   `{2}` is option (optional: empty string).
                     *   `http://localhost:8888/etc/#token={0}&correlationId={1}`
                     *   `http://domain.exp/token/{0}/{1}`
                     *   `http://your.domain/?token={0}&correlationId={1}`
@@ -199,20 +199,20 @@
 
 
     *   ##### **Method /v1/access/ & /v2/access/**
-        *   Get token access, with used token refresh from authen. And get token access for access API.
-            *   Token access has expired in 3 minutes.
-            *   Recommend to use token access for access API in 1 time, and request new token access for use API in next time.
+        *   Obtain a token access using the refresh token received from authentication.
+            *   Token access expires in 3 minutes.
+            *   Recommended practice: use token access for one API session/call, and request a fresh token access for subsequent calls.
         *   **Package**
-            *   Base64 all parameter, with “.” (dot).
+            *   Base64 encoded parameters, separated by a dot (`.`):
             *   **tokenRefresh**
-                *   Used Data “tokenRefresh” from package **authen** (supports both ES512 and RS512)
+                *   Refresh token value obtained from authentication (supports both ES512 and RS512).
             *   **systemkey**
                 *   System Key.
         *   **Example**
-            *   Function generate package
+            *   Generate package function:
                 *   **package = base64({tokenRefresh}.{GuiAuthKey})**
-            *   Path (v1 or v2)
-                *   **{domain}/v2/access** (package with header)
+            *   Path (v1 or v2):
+                *   **{domain}/v2/access** (package in request header)
                 *   **{domain}/v2/access?correlationId={UUID}**
                 *   **{domain}/v2/access?package={package}&correlationId={UUID}**
                 *   *(Or `{domain}/v1/access` for legacy endpoint)*
@@ -228,15 +228,15 @@
 
 
 *   ##### **Category System Authen**
-    *   System use for generate token key.
+    *   System-to-system authentication for generating access tokens.
     *   **Method /v1/access/ & /v2/access/**
-        *   Get token access, with used API Key. And get token access for access API.
-            *   Token access has expired in 3 minutes.
-            *   Recommend to use token access for access API in 1 time, and request new token access for use API in next time.
+        *   Obtain a token access using an authorized API Key.
+            *   Token access expires in 3 minutes.
+            *   Recommended practice: request a fresh token access per API interaction batch.
         *   **Package**
-            *   No Package.
+            *   No Package required.
         *   **Example**
-            *   Path
+            *   Path:
                 *   **{domain}/v2/access/{APIKey}**
                 *   **{domain}/v2/access/{APIKey}?correlationId={UUID}**
                 *   *(Or `{domain}/v1/access/{APIKey}` for legacy endpoint)*
@@ -251,7 +251,7 @@
 
 
 *   ##### **Category API Verify Signature**
-    *   API Service use for verify signature from token access.
+    *   API Services use public keys to verify signatures of incoming access tokens.
     *   ##### **Method Public Key (v1 & v2)**
         *   **Version 1 (RS512 - RSA 8192-bit):**
             *   `/v1/publickey` (Base64 CSP blob format)
@@ -261,14 +261,14 @@
             *   `/v2/publickeypem` (PEM format `-----BEGIN PUBLIC KEY-----`)
         *   [Document & libraries](https://jwt.io/libraries)
         *   **Package**
-            *   Base64 all parameter, with “.” (dot).
+            *   Base64 encoded parameters, separated by a dot (`.`):
             *   **tokenAccess**
-                *   Used Data “tokenAccess” from package request API Authorization.
+                *   Token access extracted from the incoming API Authorization request.
             *   **systemKey**
-                *   System key
+                *   System Key.
         *   **Example**
-            *   Path
-                *   **{domain}/v2/publickey** (package with header)
+            *   Path:
+                *   **{domain}/v2/publickey** (package in request header)
                 *   **{domain}/v2/publickey?package={package}**
                 *   **{domain}/v2/publickeypem?package={package}**
                 *   *(Or `/v1/...` for RSA endpoints)*
