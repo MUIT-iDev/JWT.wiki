@@ -237,7 +237,7 @@ A common observation when comparing public keys is that ECDSA keys appear dramat
 
     *   ##### **Flow Authen**
 
-[<img src="https://cdn-mahidol.pages.dev/media/5ydoUcDP04XytFWUkbEyu5" width="600">](https://cdn-mahidol.pages.dev/media/5ydoUcDP04XytFWUkbEyu5)
+[<img src="https://cdn.mahidol.ac.th/media/5ydoUcDP04XytFWUkbEyu5" width="600">](https://cdn.mahidol.ac.th/media/5ydoUcDP04XytFWUkbEyu5)
 
 
 [(top)](#how-to-use-jwt)
@@ -260,7 +260,7 @@ A common observation when comparing public keys is that ECDSA keys appear dramat
                 *   *(Or `{domain}/v1/access/{APIKey}` for legacy endpoint)*
     *   ##### **Flow Authen**
 
-[<img src="https://cdn-mahidol.pages.dev/media/2HdtFKADFKDOUln8hWDBbv" width="600">](https://cdn-mahidol.pages.dev/media/2HdtFKADFKDOUln8hWDBbv)
+[<img src="https://cdn.mahidol.ac.th/media/2HdtFKADFKDOUln8hWDBbv" width="600">](https://cdn.mahidol.ac.th/media/2HdtFKADFKDOUln8hWDBbv)
 
 
 [(top)](#how-to-use-jwt)
@@ -292,7 +292,7 @@ A common observation when comparing public keys is that ECDSA keys appear dramat
                 *   *(Or `/v1/...` for RSA endpoints)*
     *   ##### **Flow Verify Signature**
 
-[<img src="https://cdn-mahidol.pages.dev/media/2K93XgDL5s75SjWmOsYAdJ" width="600">](https://cdn-mahidol.pages.dev/media/2K93XgDL5s75SjWmOsYAdJ)
+[<img src="https://cdn.mahidol.ac.th/media/2K93XgDL5s75SjWmOsYAdJ" width="600">](https://cdn.mahidol.ac.th/media/2K93XgDL5s75SjWmOsYAdJ)
 
 
 [(top)](#how-to-use-jwt)
