@@ -299,6 +299,18 @@ A common observation when comparing public keys is that ECDSA keys appear dramat
 
 ---
 
+*   ##### **Best Practice: Inspect JWT Header (`alg`) Before Fetching Public Key**
+
+When supporting both **v2 (`ES512`)** and **v1 (`RS512`)** tokens during migration, **do not** blindly call `/v2/publickey` first and fall back to `/v1/publickey` on exception. Doing so wastes an unnecessary HTTP round-trip and incurs exception-handling CPU overhead for every v1 token.
+
+Instead, inspect the unverified JWT Header (the first segment before `.`) in memory (microseconds, zero network cost):
+- Base64Url-decode the first segment and read the `"alg"` claim:
+  - If `alg == "ES512"` $\rightarrow$ call `/v2/publickey` (or `/v2/publickeypem`) once.
+  - If `alg == "RS512"` $\rightarrow$ call `/v1/publickey` (or `/v1/publickeypem`) once.
+  - *(Optional Safety Net)*: Only fall back if `"alg"` is missing or unrecognized.
+
+---
+
 *   ##### **Verify Signature Code Examples**
 
 #### **C# (.NET 8 / 9 / 10) - Verify ES512**
