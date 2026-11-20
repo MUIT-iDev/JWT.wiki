@@ -177,7 +177,6 @@ A common observation when comparing public keys is that ECDSA keys appear dramat
   "NameTh": "จอห์น โด",             // User's Thai name
   "Email": ["john.doe@mahidol.edu"], // Array of user's emails
   "UID": "1234567",                // User ID (e.g., Student ID or Staff ID)
-  "SystemKeyRefresh": "your-system-key" 
 }
 ```
 *(Note: If the Service is `ADFS:ThaID`, additional claims like `FirstTh`, `MidTh`, `LastTh`, `FirstEn`, `MidEn`, `LastEn` are included).*
