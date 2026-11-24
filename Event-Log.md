@@ -15,6 +15,7 @@
 * [Get Event Log by systemKey](#get-event-log-by-systemkey)
 * [Get Analytic by systemKey (Hour)](#get-analytic-by-systemkey-hour)
 * [Get Analytic by systemKey (Minutes)](#get-analytic-by-systemkey-minutes)
+* [Get Dashboard by systemKey](#get-dashboard-by-systemkey)
 * [GUI Example Get Even log for Test ⭐⭐⭐](https://mini-app.mahidol.ac.th/app/event-log/main)
 * [Description](#description)
 
@@ -293,6 +294,20 @@ processTimeMs | double | `Required🔴` เวลาที่ใช้ในก�
     * min: int default 30 minutes before (optional)
     * date: date default date now (yyyy-mm-dd hh:mm) (optional)
   * method: get
+
+## Get Dashboard by systemKey
+  * path: {domain}/evlog/v1/dashboard/{systemKey}?start={start}&end={end}
+    * systemKey: String
+    * start: datetime (optional, หากไม่ระบุจะใช้ `day` และ `date` แทน)
+    * end: datetime (optional)
+    * day: int default 7 (optional, ใช้เมื่อไม่ระบุ `start`/`end`)
+    * date: date default date now `yyyy-MM-dd` (optional, ใช้เมื่อไม่ระบุ `start`/`end`)
+  * method: get
+  * response (`content`):
+    * `kpi`: `TotalRequests`, `AvgResponseTimeMs`, `MinResponseTimeMs`, `MaxResponseTimeMs`, `ErrorCount`, `UniqueUsers`, `AuthenticatedCount`
+    * `timeline`: `TimeBucket`, `RequestCount`, `AvgLatencyMs` (รายชั่วโมงเมื่อช่วงเวลา <= 7 วัน, รายวันเมื่อ > 7 วัน)
+    * `levels`: `LogLevel`, `TotalCount`
+    * `recentErrors`: Error ล่าสุด 50 รายการ (`Timestamp`, `Level`, `ServiceName`, `Path`, `RequestUser`, `StatusCode`, `Message`, `ProcessTimeMs`, `TraceId`)
 
 # Description
 
